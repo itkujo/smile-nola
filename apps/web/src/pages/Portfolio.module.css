@@ -289,18 +289,21 @@
 
 /* ============ Modal ============ */
 .pf-modal {
+  /* At least 16px, so the close button that hangs off the frame stays on screen. */
+  --pf-modal-pad-y: max(16px, min(4vw, 4dvh));
   position: fixed;
   inset: 0;
   z-index: 100;
-  display: grid;
-  place-items: center;
-  padding: 4vw;
+  display: flex;
+  padding: var(--pf-modal-pad-y) max(16px, 4vw);
+  /* Only for screens too short for the sizing below. */
+  overflow: auto;
 }
 .pf-modal[hidden] {
   display: none;
 }
 .pf-modal-backdrop {
-  position: absolute;
+  position: fixed;
   inset: 0;
   background: rgba(5, 5, 5, 0.85);
   backdrop-filter: blur(8px);
@@ -309,13 +312,29 @@
   cursor: pointer;
 }
 .pf-modal-frame {
+  /* Height of everything but the player: border, padding and title. */
+  --pf-modal-chrome: 92px;
   position: relative;
-  max-width: 1280px;
-  width: 100%;
+  /* Auto margins centre it, and unlike centring never push its top off screen. */
+  margin: auto;
+  /* As wide as a 16:9 player that fits the height allows, up to a 1280px player. */
+  width: min(
+    100%,
+    1330px,
+    max(
+      320px,
+      (100dvh - 2 * var(--pf-modal-pad-y) - var(--pf-modal-chrome)) * 16 / 9 +
+        50px
+    )
+  );
   background: var(--sn-black);
   border: 1px solid var(--sn-gold);
   padding: 24px;
   box-shadow: 0 0 80px var(--sn-amber-20);
+}
+.pf-modal-frame:has(.pf-modal-gallery) {
+  /* The gallery link adds its own line. */
+  --pf-modal-chrome: 135px;
 }
 .pf-modal-close {
   position: absolute;
@@ -378,4 +397,20 @@
 }
 .pf-modal-gallery:hover span {
   transform: translateX(4px);
+}
+/* Phones in landscape: tighter spacing, leaving room for a two-line title. */
+@media (max-height: 500px) {
+  .pf-modal-frame {
+    --pf-modal-chrome: 90px;
+    padding-block: 12px;
+  }
+  .pf-modal-frame:has(.pf-modal-gallery) {
+    --pf-modal-chrome: 123px;
+  }
+  .pf-modal-title {
+    margin-bottom: 8px;
+  }
+  .pf-modal-gallery {
+    margin-top: 8px;
+  }
 }
