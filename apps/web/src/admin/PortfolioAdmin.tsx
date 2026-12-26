@@ -194,6 +194,26 @@ export function PortfolioAdmin({ items }: { items: Array<PortfolioItem> }) {
               <span className="sn-underline-glow" />
             </label>
 
+            <label className={`sn-field-wrap ${s.span2}`}>
+              <span className="sn-field-label">
+                Case study URL{' '}
+                <span className={s.hint}>
+                  — optional. A page about this piece, on this site or
+                  elsewhere. Renders as a small "Case study →" link on the
+                  public card and under the video.
+                </span>
+              </span>
+              <input
+                type="text"
+                name="case_study_url"
+                maxLength={500}
+                defaultValue={editing?.case_study_url ?? ''}
+                placeholder="/work/… or https://… (leave blank if there isn't one)"
+              />
+              <span className="sn-underline" />
+              <span className="sn-underline-glow" />
+            </label>
+
             <label className={s.checkboxWrap}>
               <input
                 type="checkbox"
@@ -309,6 +329,18 @@ export function PortfolioAdmin({ items }: { items: Array<PortfolioItem> }) {
                         rel="noopener noreferrer"
                       >
                         {it.gallery_url}
+                      </A>
+                    </p>
+                  )}
+                  {it.case_study_url && (
+                    <p className={s.urlLine}>
+                      <span className={s.urlLabel}>Case study:</span>{' '}
+                      <A
+                        href={it.case_study_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {it.case_study_url}
                       </A>
                     </p>
                   )}

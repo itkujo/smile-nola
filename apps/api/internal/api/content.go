@@ -21,6 +21,7 @@ func (s *Server) contentOps() map[string]operation {
 	texts := []schema.Field{
 		field("url", schema.Opt(schema.Str(schema.Trimmed, schema.Max(500)))),
 		field("gallery_url", schema.Opt(schema.Str(schema.Trimmed, schema.Max(500)))),
+		field("case_study_url", schema.Opt(schema.Str(schema.Trimmed, schema.Max(500)))),
 		field("description", schema.Opt(schema.Str(schema.Trimmed, schema.Max(2000)))),
 	}
 	create := func(fields ...schema.Field) schema.Schema {
@@ -158,7 +159,7 @@ func checkFile(f *upload) error {
 // portfolioChanges works out the columns, including what a video link implies.
 func (s *Server) portfolioChanges(c *call) (store.Changes, error) {
 	set := changes(c.in)
-	for _, k := range []string{"url", "gallery_url", "description"} {
+	for _, k := range []string{"url", "gallery_url", "case_study_url", "description"} {
 		if set[k] == "" {
 			set[k] = nil
 		}

@@ -48,6 +48,9 @@ func TestMigratesOldDatabase(t *testing.T) {
 		if err != nil || len(items) != 1 || items[0].Title != "First" {
 			t.Fatalf("portfolio = %+v, %v", items, err)
 		}
+		if err := s.UpdatePortfolio(items[0].ID, Changes{"case_study_url": "/work/first"}); err != nil {
+			t.Fatalf("case_study_url was not added: %v", err)
+		}
 		if _, err := s.InsertPortfolio(Changes{"title": "No link", "url": nil, "collections": []string{"smile"}}); err != nil {
 			t.Fatalf("url should be optional: %v", err)
 		}

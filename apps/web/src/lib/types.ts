@@ -19,6 +19,7 @@ export interface PortfolioItem {
   provider: string | null
   description: string | null
   gallery_url: string | null
+  case_study_url: string | null
   featured: number
   display_order: number
 }

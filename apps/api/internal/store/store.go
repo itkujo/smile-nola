@@ -247,21 +247,19 @@ func migratePortfolio(tx *sql.Tx) error {
 			return err
 		}
 	}
-	if !have["gallery_url"] {
-		if _, err := tx.Exec(`ALTER TABLE portfolio_items ADD COLUMN gallery_url TEXT`); err != nil {
-			return err
-		}
+	if err := addColumns(tx, "portfolio_items", "gallery_url TEXT", "case_study_url TEXT"); err != nil {
+		return err
 	}
 	if !notNull["url"] {
 		return nil
 	}
 	// SQLite cannot relax NOT NULL in place, so rebuild the table.
-	const cols = `id, created_at, collections, title, url, thumbnail_url, embed_id, provider, description, gallery_url, featured, display_order`
+	const cols = `id, created_at, collections, title, url, thumbnail_url, embed_id, provider, description, gallery_url, case_study_url, featured, display_order`
 	_, err = tx.Exec(`
 		CREATE TABLE portfolio_items_new (
 		  id INTEGER PRIMARY KEY AUTOINCREMENT, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
 		  collections TEXT NOT NULL DEFAULT '[]', title TEXT NOT NULL, url TEXT, thumbnail_url TEXT,
-		  embed_id TEXT, provider TEXT, description TEXT, gallery_url TEXT,
+		  embed_id TEXT, provider TEXT, description TEXT, gallery_url TEXT, case_study_url TEXT,
 		  featured INTEGER NOT NULL DEFAULT 0, display_order INTEGER NOT NULL DEFAULT 0);
 		INSERT INTO portfolio_items_new (` + cols + `) SELECT ` + cols + ` FROM portfolio_items;
 		DROP TABLE portfolio_items;

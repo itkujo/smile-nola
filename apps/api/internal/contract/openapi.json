@@ -10666,6 +10666,10 @@
           "type": "string",
           "maxLength": 500
          },
+         "case_study_url": {
+          "type": "string",
+          "maxLength": 500
+         },
          "description": {
           "type": "string",
           "maxLength": 2000
@@ -10722,6 +10726,10 @@
           "maxLength": 500
          },
          "gallery_url": {
+          "type": "string",
+          "maxLength": 500
+         },
+         "case_study_url": {
           "type": "string",
           "maxLength": 500
          },
@@ -11429,6 +11437,10 @@
           "type": "string",
           "maxLength": 500
          },
+         "case_study_url": {
+          "type": "string",
+          "maxLength": 500
+         },
          "description": {
           "type": "string",
           "maxLength": 2000
@@ -11479,6 +11491,10 @@
           "maxLength": 500
          },
          "gallery_url": {
+          "type": "string",
+          "maxLength": 500
+         },
+         "case_study_url": {
           "type": "string",
           "maxLength": 500
          },
