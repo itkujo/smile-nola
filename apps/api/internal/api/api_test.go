@@ -165,6 +165,52 @@ func TestInquiryForms(t *testing.T) {
 	}
 }
 
+func TestPortfolioCaseStudy(t *testing.T) {
+	s := start(t, config.Config{})
+	id, err := s.srv.Store.InsertPortfolio(store.Changes{"title": "Film", "thumbnail_url": "/t.jpg", "collections": []string{"smile"}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	admin := s.token("write:portfolio")
+	item := func() map[string]any { return s.want(200, "GET", "/portfolio/1", nil, admin) }
+	if v, sent := item()["case_study_url"]; id != 1 || !sent || v != nil {
+		t.Error("an item without one should say null:", item())
+	}
+	const page = "/work/lindsey-daniel-wedding-site"
+	s.want(200, "PATCH", "/portfolio/1", map[string]any{"case_study_url": " " + page + " "}, admin)
+	s.want(200, "PATCH", "/portfolio/1", map[string]any{"title": "Renamed"}, admin)
+	if got := item(); got["case_study_url"] != page || got["gallery_url"] != nil {
+		t.Error(got)
+	}
+	s.want(400, "PATCH", "/portfolio/1", map[string]any{"case_study_url": strings.Repeat("x", 501)}, admin)
+	list := s.want(200, "POST", "/mcp", map[string]any{"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": map[string]any{"name": "portfolio_list"}}, admin)
+	if b, _ := json.Marshal(list); !bytes.Contains(b, []byte(page)) {
+		t.Error("agents do not see it:", list)
+	}
+	s.want(200, "PATCH", "/portfolio/1", map[string]any{"case_study_url": ""}, admin)
+	if got := item()["case_study_url"]; got != nil {
+		t.Error("a blank should clear it:", got)
+	}
+}
+
+func TestShowcaseIsServed(t *testing.T) {
+	s := start(t, config.Config{})
+	for method, want := range map[string]int{"GET": 200, "HEAD": 200, "POST": 405} {
+		req, err := http.NewRequest(method, s.url+"/showcase/lindsey-daniel/", nil)
+		if err != nil {
+			t.Fatal(err)
+		}
+		res, err := http.DefaultClient.Do(req)
+		if err != nil {
+			t.Fatal(err)
+		}
+		res.Body.Close()
+		if res.StatusCode != want {
+			t.Errorf("%s: status %d, want %d", method, res.StatusCode, want)
+		}
+	}
+}
+
 func TestRoutingErrors(t *testing.T) {
 	s := start(t, config.Config{})
 	if got := message(s.want(404, "GET", "/nope", nil, nil)); got != "No endpoint at /api/v1/nope." {

@@ -262,6 +262,9 @@
     border-color 200ms ease,
     color 200ms ease;
 }
+.pf-gallery-link + .pf-gallery-link {
+  margin-left: 20px;
+}
 .pf-gallery-link:hover {
   color: var(--sn-amber);
   border-bottom-color: var(--sn-gold);
@@ -386,6 +389,9 @@
   transition:
     border-color 200ms ease,
     color 200ms ease;
+}
+.pf-modal-gallery + .pf-modal-gallery {
+  margin-left: 24px;
 }
 .pf-modal-gallery:hover {
   color: var(--sn-amber);

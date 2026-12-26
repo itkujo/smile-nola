@@ -28,9 +28,11 @@ import { Route as AdminTestimonialsRouteImport } from './routes/admin/testimonia
 import { Route as AdminTokensRouteImport } from './routes/admin/tokens'
 import { Route as AdminLoginRouteImport } from './routes/admin_.login'
 import { Route as ApiSplatRouteImport } from './routes/api.$'
+import { Route as ShowcaseSplatRouteImport } from './routes/showcase.$'
 import { Route as UploadsSplatRouteImport } from './routes/uploads.$'
 import { Route as SiteCollectionsIndexRouteImport } from './routes/_site/collections/index'
 import { Route as SiteCollectionsSlugRouteImport } from './routes/_site/collections/$slug'
+import { Route as SiteWorkLindseyDanielWeddingSiteRouteImport } from './routes/_site/work/lindsey-daniel-wedding-site'
 import { Route as AdminInquiriesIndexRouteImport } from './routes/admin/inquiries.index'
 import { Route as AdminInquiriesIdRouteImport } from './routes/admin/inquiries.$id'
 import { Route as AdminPackageBuilderIndexRouteImport } from './routes/admin/package-builder.index'
@@ -130,6 +132,11 @@ const ApiSplatRoute = ApiSplatRouteImport.update({
   path: '/api/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ShowcaseSplatRoute = ShowcaseSplatRouteImport.update({
+  id: '/showcase/$',
+  path: '/showcase/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const UploadsSplatRoute = UploadsSplatRouteImport.update({
   id: '/uploads/$',
   path: '/uploads/$',
@@ -145,6 +152,12 @@ const SiteCollectionsSlugRoute = SiteCollectionsSlugRouteImport.update({
   path: '/collections/$slug',
   getParentRoute: () => SiteRoute,
 } as any)
+const SiteWorkLindseyDanielWeddingSiteRoute =
+  SiteWorkLindseyDanielWeddingSiteRouteImport.update({
+    id: '/work/lindsey-daniel-wedding-site',
+    path: '/work/lindsey-daniel-wedding-site',
+    getParentRoute: () => SiteRoute,
+  } as any)
 const AdminInquiriesIndexRoute = AdminInquiriesIndexRouteImport.update({
   id: '/inquiries/',
   path: '/inquiries/',
@@ -185,9 +198,11 @@ export interface FileRoutesByFullPath {
   '/admin/tokens': typeof AdminTokensRoute
   '/admin/login': typeof AdminLoginRoute
   '/api/$': typeof ApiSplatRoute
+  '/showcase/$': typeof ShowcaseSplatRoute
   '/uploads/$': typeof UploadsSplatRoute
   '/admin/': typeof AdminIndexRoute
   '/collections/$slug': typeof SiteCollectionsSlugRoute
+  '/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
   '/admin/package-builder/$id': typeof AdminPackageBuilderIdRoute
   '/collections/': typeof SiteCollectionsIndexRoute
@@ -210,10 +225,12 @@ export interface FileRoutesByTo {
   '/admin/tokens': typeof AdminTokensRoute
   '/admin/login': typeof AdminLoginRoute
   '/api/$': typeof ApiSplatRoute
+  '/showcase/$': typeof ShowcaseSplatRoute
   '/uploads/$': typeof UploadsSplatRoute
   '/': typeof SiteIndexRoute
   '/admin': typeof AdminIndexRoute
   '/collections/$slug': typeof SiteCollectionsSlugRoute
+  '/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
   '/admin/package-builder/$id': typeof AdminPackageBuilderIdRoute
   '/collections': typeof SiteCollectionsIndexRoute
@@ -239,10 +256,12 @@ export interface FileRoutesById {
   '/admin/tokens': typeof AdminTokensRoute
   '/admin_/login': typeof AdminLoginRoute
   '/api/$': typeof ApiSplatRoute
+  '/showcase/$': typeof ShowcaseSplatRoute
   '/uploads/$': typeof UploadsSplatRoute
   '/_site/': typeof SiteIndexRoute
   '/admin/': typeof AdminIndexRoute
   '/_site/collections/$slug': typeof SiteCollectionsSlugRoute
+  '/_site/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
   '/admin/package-builder/$id': typeof AdminPackageBuilderIdRoute
   '/_site/collections/': typeof SiteCollectionsIndexRoute
@@ -269,9 +288,11 @@ export interface FileRouteTypes {
     | '/admin/tokens'
     | '/admin/login'
     | '/api/$'
+    | '/showcase/$'
     | '/uploads/$'
     | '/admin/'
     | '/collections/$slug'
+    | '/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
     | '/admin/package-builder/$id'
     | '/collections/'
@@ -294,10 +315,12 @@ export interface FileRouteTypes {
     | '/admin/tokens'
     | '/admin/login'
     | '/api/$'
+    | '/showcase/$'
     | '/uploads/$'
     | '/'
     | '/admin'
     | '/collections/$slug'
+    | '/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
     | '/admin/package-builder/$id'
     | '/collections'
@@ -322,10 +345,12 @@ export interface FileRouteTypes {
     | '/admin/tokens'
     | '/admin_/login'
     | '/api/$'
+    | '/showcase/$'
     | '/uploads/$'
     | '/_site/'
     | '/admin/'
     | '/_site/collections/$slug'
+    | '/_site/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
     | '/admin/package-builder/$id'
     | '/_site/collections/'
@@ -340,6 +365,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   AdminLoginRoute: typeof AdminLoginRoute
   ApiSplatRoute: typeof ApiSplatRoute
+  ShowcaseSplatRoute: typeof ShowcaseSplatRoute
   UploadsSplatRoute: typeof UploadsSplatRoute
 }
 
@@ -478,6 +504,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/showcase/$': {
+      id: '/showcase/$'
+      path: '/showcase/$'
+      fullPath: '/showcase/$'
+      preLoaderRoute: typeof ShowcaseSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/uploads/$': {
       id: '/uploads/$'
       path: '/uploads/$'
@@ -497,6 +530,13 @@ declare module '@tanstack/react-router' {
       path: '/collections/$slug'
       fullPath: '/collections/$slug'
       preLoaderRoute: typeof SiteCollectionsSlugRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/work/lindsey-daniel-wedding-site': {
+      id: '/_site/work/lindsey-daniel-wedding-site'
+      path: '/work/lindsey-daniel-wedding-site'
+      fullPath: '/work/lindsey-daniel-wedding-site'
+      preLoaderRoute: typeof SiteWorkLindseyDanielWeddingSiteRouteImport
       parentRoute: typeof SiteRoute
     }
     '/admin/inquiries/': {
@@ -539,6 +579,7 @@ interface SiteRouteChildren {
   SitePortfolioRoute: typeof SitePortfolioRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SiteCollectionsSlugRoute: typeof SiteCollectionsSlugRoute
+  SiteWorkLindseyDanielWeddingSiteRoute: typeof SiteWorkLindseyDanielWeddingSiteRoute
   SiteCollectionsIndexRoute: typeof SiteCollectionsIndexRoute
 }
 
@@ -551,6 +592,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SitePortfolioRoute: SitePortfolioRoute,
   SiteIndexRoute: SiteIndexRoute,
   SiteCollectionsSlugRoute: SiteCollectionsSlugRoute,
+  SiteWorkLindseyDanielWeddingSiteRoute: SiteWorkLindseyDanielWeddingSiteRoute,
   SiteCollectionsIndexRoute: SiteCollectionsIndexRoute,
 }
 
@@ -591,6 +633,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   AdminLoginRoute: AdminLoginRoute,
   ApiSplatRoute: ApiSplatRoute,
+  ShowcaseSplatRoute: ShowcaseSplatRoute,
   UploadsSplatRoute: UploadsSplatRoute,
 }
 export const routeTree = rootRouteImport

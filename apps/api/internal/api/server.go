@@ -27,6 +27,7 @@ import (
 	"github.com/itkujo/smile-nola/api/internal/media"
 	"github.com/itkujo/smile-nola/api/internal/notify"
 	"github.com/itkujo/smile-nola/api/internal/schema"
+	"github.com/itkujo/smile-nola/api/internal/showcase"
 	"github.com/itkujo/smile-nola/api/internal/store"
 	"github.com/itkujo/smile-nola/api/internal/vsco"
 )
@@ -117,6 +118,9 @@ func (s *Server) Handler() http.Handler {
 	root.Get("/health", s.health)
 	root.Get("/internal/content", s.publicContent)
 	root.Get("/uploads/portfolio/{name}", s.thumbnail)
+	saved := showcase.Handler()
+	root.Method(http.MethodGet, showcase.Prefix+"/*", saved)
+	root.Method(http.MethodHead, showcase.Prefix+"/*", saved)
 	root.HandleFunc(prefix+"/mcp", s.mcp)
 	root.Handle(prefix, trimSlash(api))
 	root.Handle(prefix+"/*", trimSlash(api))

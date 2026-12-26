@@ -194,6 +194,11 @@ export function Portfolio({ items, initialFilter }: Props) {
                           Gallery <span aria-hidden="true">→</span>
                         </A>
                       )}
+                      {it.case_study_url && (
+                        <A className={s.pfGalleryLink} href={it.case_study_url}>
+                          Case study <span aria-hidden="true">→</span>
+                        </A>
+                      )}
                     </div>
                   </article>
                 )

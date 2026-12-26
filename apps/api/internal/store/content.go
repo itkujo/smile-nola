@@ -53,6 +53,7 @@ type PortfolioItem struct {
 	Provider     *string     `json:"provider"`
 	Description  *string     `json:"description"`
 	GalleryURL   *string     `json:"gallery_url"`
+	CaseStudyURL *string     `json:"case_study_url"`
 	Featured     int64       `json:"featured"`
 	DisplayOrder int64       `json:"display_order"`
 }

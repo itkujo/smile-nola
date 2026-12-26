@@ -57,6 +57,7 @@ CREATE TABLE IF NOT EXISTS portfolio_items (
   provider       TEXT,
   description    TEXT,
   gallery_url    TEXT,                          -- optional link to the full client gallery
+  case_study_url TEXT,                          -- optional link to a page about the work
   featured       INTEGER NOT NULL DEFAULT 0,
   display_order  INTEGER NOT NULL DEFAULT 0
 );

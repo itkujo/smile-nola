@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import type { PortfolioItem } from '@/lib/types'
 import { embedSrc } from '@/lib/video'
+import { A } from '@/components/A'
 import s from '@/pages/Portfolio.module.css'
 
 interface Props {
@@ -75,6 +76,11 @@ export function VideoPlayer({ item, onClose }: Props) {
           >
             View the full gallery <span aria-hidden="true">→</span>
           </a>
+        )}
+        {item.case_study_url && (
+          <A className={s.pfModalGallery} href={item.case_study_url}>
+            Case study <span aria-hidden="true">→</span>
+          </A>
         )}
       </div>
     </div>
