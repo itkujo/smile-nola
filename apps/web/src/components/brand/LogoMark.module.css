@@ -1,0 +1,7 @@
+.logomark {
+  display: inline-block;
+  line-height: 0;
+}
+.logomark--glow {
+  filter: drop-shadow(0 0 18px var(--sn-amber-20));
+}

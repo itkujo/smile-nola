@@ -3,7 +3,7 @@
 # Smile NOLA Booth — Desktop Launcher (Start)
 #
 # Invoked by the "Smile NOLA Booth — Start" desktop icon. Brings up the
-# booth container in Docker (the site image in booth mode):
+# booth container in Docker (the site and its API in booth mode):
 #
 #   docker compose -f docker-compose.booth.yml up -d
 #
@@ -16,7 +16,7 @@
 # a duplicate and tells you to stop it first.
 #
 # Why Docker (vs. running pnpm directly):
-#   • Same image as smile-nola.com, started with SMILE_NOLA_MODE=booth.
+#   • Same code as smile-nola.com, started with SMILE_NOLA_MODE=booth.
 #     No "works in dev but not prod" gap.
 #   • Sandboxed: the server cannot see anything outside the
 #     container. Friendly when the booth Wi-Fi is hostile.
@@ -85,8 +85,7 @@ URL="http://${LAN_IP}:${PORT}"
 
 # ---- Launch the Konsole window that will pull/run + tail logs -------------
 # We do the docker compose up INSIDE Konsole rather than out here so the
-# operator sees the build progress (first time only, ~3-4 min for
-# better-sqlite3 native compile against Alpine) and any failures.
+# operator sees the download the first time, and any failures.
 exec konsole \
   --workdir "$REPO_ROOT" \
   --hold \

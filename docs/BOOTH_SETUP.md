@@ -2,10 +2,10 @@
 
 How to run the expo kiosk at the **New Orleans Bridal & Wedding Expo** (or any future event).
 
-The booth is **not a separate app**. It is the same site image as smile-nola.com, started in *booth mode* on a laptop (or a Pi / ZimaBlade). The kiosk lives at `/booth`; the laptop keeps its own `leads.db`, and a sync loop pushes captured leads to the production site whenever the laptop is online. Wi-Fi at an expo is bad, so nothing about capturing a lead needs the internet.
+The booth is **not a separate app**. It is the same site and API as smile-nola.com, packed into one image and started in *booth mode* on a laptop (or a Pi / ZimaBlade). The kiosk lives at `/booth`; the laptop keeps its own `leads.db`, and a sync loop pushes captured leads to the production site whenever the laptop is online. Wi-Fi at an expo is bad, so nothing about capturing a lead needs the internet.
 
 ```
-iPad  --Wi-Fi-->  booth laptop (this image, SMILE_NOLA_MODE=booth)
+iPad  --Wi-Fi-->  booth laptop (the booth image, SMILE_NOLA_MODE=booth)
                     |  /booth                  the kiosk
                     |  /admin/booth            leads, sync status, Drain now
                     |  ./data/leads.db         the booth's own database
@@ -50,7 +50,7 @@ Fill in `apps/site/.env.booth`:
 
 The first start pulls `ghcr.io/itkujo/smile-nola/booth:latest` (about a minute); later starts take seconds. The script prints the iPad URL and a QR code. To run a local build instead of the published image: `BOOTH_IMAGE=local docker compose -f docker-compose.booth.yml up -d --build`.
 
-The sync loop starts on the first request after boot (Astro has no start hook); the container healthcheck makes that happen within seconds, so you do not need to do anything.
+The sync loop starts with the container; you do not need to do anything.
 
 ---
 

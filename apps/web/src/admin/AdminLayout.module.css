@@ -1,0 +1,153 @@
+.admin-body {
+  background-color: var(--sn-black);
+  color: var(--sn-ivory);
+  min-height: 100vh;
+  font-family: var(--font-body);
+}
+
+.admin-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 14px clamp(20px, 4vw, 40px);
+  background: rgba(5, 5, 5, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--sn-gold-24);
+}
+
+.admin-bar .brand {
+  display: inline-flex;
+  line-height: 0;
+}
+
+.admin-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 28px;
+}
+.admin-nav .nav-link {
+  color: rgba(248, 244, 234, 0.75);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  padding: 6px 2px;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease;
+}
+.admin-nav .nav-link:hover,
+.admin-nav .nav-link:focus-visible {
+  color: var(--sn-gold);
+  outline: none;
+}
+.admin-nav .nav-link.is-active {
+  color: var(--sn-gold);
+  border-bottom-color: var(--sn-gold);
+}
+
+.admin-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.build-pill {
+  background: transparent;
+  color: var(--sn-muted-stone);
+  border: 1px solid var(--sn-gold-12);
+  font-family: var(--font-body);
+  /* Tabular-style numerals so the SHA looks even */
+  font-variant-numeric: tabular-nums;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+.build-pill:hover,
+.build-pill:focus-visible {
+  color: var(--sn-ivory);
+  border-color: var(--sn-gold-24);
+  outline: none;
+}
+.build-pill.is-copied {
+  color: var(--sn-gold);
+  border-color: var(--sn-gold-40);
+  background: rgba(212, 175, 55, 0.06);
+}
+.build-pill__sha {
+  color: var(--sn-ivory);
+  font-weight: 500;
+}
+.build-pill__sep {
+  opacity: 0.45;
+}
+.build-pill__copied {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.logout-btn {
+  background: transparent;
+  color: var(--sn-muted-stone);
+  border: 1px solid var(--sn-gold-24);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+.logout-btn:hover,
+.logout-btn:focus-visible {
+  color: var(--sn-gold);
+  border-color: var(--sn-gold);
+  outline: none;
+}
+
+.admin-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vh, 64px) clamp(20px, 4vw, 40px)
+    clamp(64px, 10vh, 120px);
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+  .admin-bar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .admin-nav {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .admin-nav ul {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  /* Drop the date half of the build pill on narrow screens; the
+         SHA alone is plenty (the tooltip still has the full info). */
+  .build-pill__sep,
+  .build-pill__time {
+    display: none;
+  }
+}

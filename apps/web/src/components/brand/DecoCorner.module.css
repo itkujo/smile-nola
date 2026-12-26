@@ -1,0 +1,47 @@
+.deco-corner {
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  border: 1px solid var(--sn-gold);
+  pointer-events: none;
+}
+.pos-tl {
+  top: 0;
+  left: 0;
+  border-right: 0;
+  border-bottom: 0;
+}
+.pos-tr {
+  top: 0;
+  right: 0;
+  border-left: 0;
+  border-bottom: 0;
+}
+.pos-bl {
+  bottom: 0;
+  left: 0;
+  border-right: 0;
+  border-top: 0;
+}
+.pos-br {
+  bottom: 0;
+  right: 0;
+  border-left: 0;
+  border-top: 0;
+}
+
+.is-animated {
+  opacity: 0;
+  transform: scale(0.7);
+  animation: deco-in 1.2s var(--ease-cinematic) forwards;
+}
+@keyframes deco-in {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

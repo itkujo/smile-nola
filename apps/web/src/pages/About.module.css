@@ -1,0 +1,312 @@
+/* ============ HERO ============ */
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--sn-black);
+  padding: clamp(140px, 18vh, 200px) clamp(28px, 6vw, 96px)
+    clamp(72px, 10vh, 120px);
+  text-align: center;
+  border-bottom: 1px solid var(--sn-gold-24);
+}
+.about-hero-inner {
+  position: relative;
+  z-index: 10;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+.eyebrow {
+  color: var(--sn-gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.about-title {
+  font-weight: 400;
+  font-size: clamp(34px, 5vw, 72px);
+  line-height: 1.05;
+  color: var(--sn-gold);
+  margin: 0;
+  max-width: 20ch;
+  text-shadow: 0 0 36px var(--sn-amber-20);
+}
+.about-title .script {
+  font-family: var(--font-italic-serif);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--sn-champagne);
+  text-transform: none;
+  font-size: 1.15em;
+}
+.about-lede {
+  color: var(--sn-champagne);
+  font-size: clamp(0.96rem, 1.2vw, 1.1rem);
+  line-height: 1.7;
+  max-width: 56ch;
+  margin: 0;
+}
+
+/* ============ FOUNDER STORY ============ */
+.founder {
+  background-color: var(--sn-soft-black);
+  padding: clamp(72px, 12vh, 140px) clamp(28px, 6vw, 96px);
+}
+.founder-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(36px, 5vw, 72px);
+  align-items: start;
+}
+@media (min-width: 900px) {
+  .founder-grid {
+    grid-template-columns: 1fr 1.4fr;
+  }
+}
+
+.founder-portrait {
+  position: sticky;
+  top: 100px;
+}
+@media (max-width: 900px) {
+  .founder-portrait {
+    position: relative;
+    top: 0;
+  }
+}
+.portrait-inner {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 360px;
+  background:
+    radial-gradient(50% 60% at 50% 45%, var(--sn-gold-12), transparent 65%),
+    linear-gradient(135deg, var(--sn-black) 0%, var(--sn-soft-black) 100%);
+  border: 1px solid var(--sn-gold-24);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+/* Real photograph: fill the frame edge-to-edge with cover. The crop in
+   /public/images/daniel.jpg is already 4:5, so cover ≈ contain here, but
+   cover protects us if the source ever drifts off-ratio. */
+.portrait-inner.has-image {
+  background: var(--sn-black);
+}
+.portrait-inner.has-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.portrait-inner .caption {
+  position: absolute;
+  bottom: 18px;
+  left: 22px;
+  z-index: 2;
+  color: var(--sn-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  /* Subtle dark scrim so gold letters stay legible over the photo */
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.founder-body {
+  min-width: 0;
+}
+.founder-body h2 {
+  font-weight: 400;
+  font-size: clamp(32px, 4vw, 56px);
+  color: var(--sn-ivory);
+  margin: 14px 0 28px;
+  line-height: 1.05;
+}
+.founder-text {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.founder-text p {
+  color: var(--sn-champagne);
+  font-size: clamp(0.96rem, 1.15vw, 1.08rem);
+  line-height: 1.8;
+  margin: 0;
+  max-width: 62ch;
+}
+
+/* ============ LINEAGE (Ed Masters) ============ */
+.lineage {
+  background-color: var(--sn-black);
+  padding: clamp(64px, 10vh, 120px) clamp(28px, 6vw, 96px);
+  text-align: center;
+  border-top: 1px solid var(--sn-gold-12);
+  border-bottom: 1px solid var(--sn-gold-12);
+}
+.lineage-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.lineage h2 {
+  font-weight: 400;
+  font-size: clamp(26px, 3.4vw, 42px);
+  color: var(--sn-ivory);
+  margin: 12px 0 24px;
+  line-height: 1.05;
+}
+.lineage p {
+  color: var(--sn-champagne);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+.lineage p.muted {
+  color: var(--sn-muted-stone);
+  font-size: 0.85rem;
+  margin-top: 24px;
+  opacity: 0.7;
+}
+.lineage a {
+  color: var(--sn-gold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--sn-gold-40);
+  transition: text-decoration-color 200ms ease;
+}
+.lineage a:hover {
+  text-decoration-color: var(--sn-gold);
+}
+.lineage strong {
+  color: var(--sn-ivory);
+  font-weight: 500;
+}
+
+/* ============ THE STANDARD ============ */
+.standard {
+  background-color: var(--sn-soft-black);
+  padding: clamp(72px, 12vh, 140px) clamp(28px, 6vw, 96px);
+}
+.standard header {
+  text-align: center;
+  margin-bottom: clamp(48px, 6vw, 72px);
+}
+.standard h2 {
+  font-weight: 400;
+  font-size: clamp(28px, 3.6vw, 48px);
+  color: var(--sn-ivory);
+  margin: 14px 0 0;
+  line-height: 1.05;
+}
+.steps {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.step {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 22px;
+  align-items: start;
+  padding: 24px 0 32px;
+  border-bottom: 1px solid var(--sn-gold-12);
+}
+.step:last-of-type {
+  border-bottom: 0;
+}
+.step-num {
+  font-weight: 400;
+  font-size: clamp(38px, 5vw, 64px);
+  color: var(--sn-gold);
+  opacity: 0.6;
+  line-height: 1;
+  text-shadow: 0 0 24px var(--sn-amber-20);
+}
+.step-body h3 {
+  margin: 0 0 10px;
+  color: var(--sn-ivory);
+  font-weight: 400;
+  font-size: clamp(20px, 2.4vw, 30px);
+  line-height: 1.1;
+}
+.step-body p {
+  color: var(--sn-champagne);
+  font-size: 0.98rem;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 60ch;
+}
+
+/* ============ CLOSING ============ */
+.about-close {
+  position: relative;
+  background-color: var(--sn-black);
+  padding: clamp(96px, 14vh, 160px) clamp(28px, 6vw, 96px);
+  text-align: center;
+  border-top: 1px solid var(--sn-gold-24);
+  overflow: hidden;
+}
+.close-inner {
+  position: relative;
+  z-index: 10;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+.close-headline {
+  font-weight: 400;
+  font-size: clamp(30px, 4.5vw, 64px);
+  line-height: 1.05;
+  color: var(--sn-gold);
+  margin: 0;
+  max-width: 20ch;
+  text-shadow: 0 0 36px var(--sn-amber-20);
+}
+.close-headline .script {
+  font-family: var(--font-italic-serif);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--sn-champagne);
+  text-transform: none;
+  font-size: 1.15em;
+}
+.signature {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.sig-line {
+  margin: 0;
+  color: var(--sn-muted-stone);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+.sig-name {
+  margin: 0;
+  color: var(--sn-gold);
+  font-size: clamp(38px, 5vw, 56px);
+  line-height: 1;
+  text-shadow: 0 0 20px var(--sn-amber-20);
+}
+.sig-role {
+  margin: 8px 0 0;
+  color: var(--sn-muted-stone);
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+}

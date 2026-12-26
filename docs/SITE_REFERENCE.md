@@ -1,5 +1,10 @@
 # Smile NOLA — Site Reference
 
+> The file paths below are those of the Astro site in `apps/site`. The pages,
+> copy and look are the same in the site that replaces it: its pages are in
+> `apps/web/src/pages`, their content in `apps/web/src/content`, and the admin
+> in `apps/web/src/admin`.
+
 ## What this document is
 
 A complete reference of the marketing site at smile-nola.com — the live

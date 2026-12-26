@@ -1,10 +1,14 @@
 # Deploying Smile NOLA to Coolify
 
-The marketing site (`apps/site`) ships as a single Docker container built from
-`apps/site/Dockerfile` and orchestrated by the repo-root `docker-compose.yml`.
+Two containers, both built from the repo-root `Dockerfile` and run by the
+repo-root `docker-compose.yml`:
+
+- `site` — the pages (`apps/web`). The only one the public reaches.
+- `api` — the Go API (`apps/api`), with the SQLite database and the uploads.
+
 Coolify is the deploy target — it builds from this GitHub repo, manages
 environment variables, owns DNS + TLS via its built-in Traefik, and persists
-the SQLite database + uploaded thumbnails between deploys.
+the data between deploys.
 
 This guide assumes you already have:
 
@@ -61,21 +65,36 @@ optional.
 | `ADMIN_PASSWORD` | The single password gate for `/admin/*`. Pick something strong — there's no per-user auth, this is the master key. |
 | `ADMIN_SESSION_SECRET` | At least 32 random bytes. Used to HMAC-sign the admin cookie. Generate with `openssl rand -hex 32` on any Unix box. |
 
-### Optional — SMTP for inquiry email notifications
+### Optional
 
-If any of these are blank the server skips SMTP and just writes inquiries to
-SQLite (you'll still see them in `/admin/inquiries`).
+Without `RESEND_API_KEY` nobody is emailed; inquiries are still saved and show
+in `/admin/inquiries`.
 
-| Variable | Example |
+| Variable | Notes |
 |---|---|
-| `NOTIFY_EMAIL` | `smilenolainfo@gmail.com` |
-| `SMTP_HOST` | `smtp.gmail.com` |
-| `SMTP_PORT` | `587` |
-| `SMTP_USER` | `smilenolainfo@gmail.com` |
-| `SMTP_PASS` | Gmail App Password (NOT your account password — generate at https://myaccount.google.com/apppasswords) |
+| `NOTIFY_EMAIL` | Where inquiry and submission alerts go. |
+| `RESEND_API_KEY` | From https://resend.com/api-keys. |
+| `RESEND_FROM` | `Smile NOLA <no-reply@mail.smile-nola.com>` |
+| `SITE_PUBLIC_URL` | The site's address, for links in builder invites and VSCO. |
+| `GOOGLE_PLACES_API_KEY` | Venue suggestions. Without it the venue is plain text. |
+| `VSCO_ENABLED`, `VSCO_API_KEY` | See [`docs/vsco-workspace-integration.md`](docs/vsco-workspace-integration.md). Nothing is sent while `VSCO_ENABLED` is blank or `0`. |
 
-Mark `ADMIN_PASSWORD`, `ADMIN_SESSION_SECRET`, and `SMTP_PASS` as **Secret**
-in the Coolify UI so they're masked.
+Mark the passwords, secrets and keys as **Secret** in the Coolify UI so they're
+masked.
+
+---
+
+### Moving from the Astro site
+
+The volume, the database and the variable names are the same, and people who
+are signed in stay signed in. Before the first deploy:
+
+1. **Back up the database** (section 4). The new API opens the same file.
+2. Check that the domain is on the `site` service in Coolify. The `api`
+   service must not have one.
+3. Deploy, then go through section 6.
+
+To go back, redeploy the commit before the switch. It reads the same volume.
 
 ---
 
@@ -88,12 +107,12 @@ volumes:
   - smile_nola_data:/data
 ```
 
-Inside the container, two things live under `/data`:
+Inside the `api` container, two things live under `/data`:
 
 - `/data/leads.db` — SQLite (inquiries, portfolio items, testimonials, booth
   leads — shared schema, separate tables)
 - `/data/uploads/portfolio/<id>.jpg` — admin-uploaded portfolio thumbnails
-  (resized to 1280×720 by Sharp on upload)
+  (resized to 1280×720 on upload)
 
 Docker named volumes survive container rebuilds and redeploys. Coolify will
 NOT delete them on a normal redeploy. To inspect or back up:
@@ -113,7 +132,7 @@ real client data) — run on the Coolify server with the container running:
 
 ```sh
 # Find the actual container name (Coolify generates one per deploy)
-CONTAINER=$(docker ps --filter "label=coolify.applicationId" --format '{{.Names}}' | grep smile-nola | head -1)
+CONTAINER=$(docker ps --filter "label=com.docker.compose.service=api" --format '{{.Names}} {{.Image}}' | grep smile-nola | cut -d' ' -f1)
 
 # Back up to a host path
 docker exec "$CONTAINER" sqlite3 /data/leads.db ".backup /tmp/leads-$(date +%F).db"
@@ -124,8 +143,7 @@ WAL files (`leads.db-wal`, `leads.db-shm`) live in the same directory and
 back up alongside the main DB file.
 
 **Why not a bind mount?** A `./data:/data` bind mount overlays the image's
-`/data` directory (which we chown to the unprivileged `app` user in the
-Dockerfile) with the host filesystem's ownership (root). The container then
+`/data` directory (which belongs to the unprivileged `app` user) with the host filesystem's ownership (root). The container then
 can't write to `/data` and SQLite fails to open the DB. Named volumes auto-
 populate from the image on first mount with ownership intact.
 
@@ -133,16 +151,11 @@ populate from the image on first mount with ownership intact.
 
 ## 5. Deploy
 
-Click **Deploy** in the Coolify UI. First build takes ~3–4 minutes (native
-deps for `better-sqlite3` + `sharp` compile against Alpine).
+Click **Deploy** in the Coolify UI. `site` starts once `api` is healthy. If one
+of them doesn't become healthy, look at its log in the **Logs** tab:
 
-The health check (`fetch http://127.0.0.1:3000/`) needs to pass before
-Coolify marks the service healthy. If it fails:
-
-- Check the **Logs** tab — most cold-start failures are missing env vars
-- The healthcheck hits the homepage, which triggers SQLite bootstrap. A
-  failure here often means the volume mount didn't apply or `/data` is
-  read-only.
+- `api`: usually the volume isn't mounted, or `/data` is read-only.
+- `site`: its check goes through to the API, so look at `api` first.
 
 ---
 
@@ -162,7 +175,7 @@ In order, hitting each from a browser:
 6. In admin, add a test portfolio item with a YouTube URL + PicTime URL +
    an uploaded thumbnail. Verify all three render on `/portfolio`.
 7. Submit a test inquiry via `/contact`. Check `/admin/inquiries` — the
-   row should be there. If SMTP is configured, the email arrives at
+   row should be there. If Resend is configured, the email arrives at
    `NOTIFY_EMAIL`.
 
 ---
@@ -172,9 +185,6 @@ In order, hitting each from a browser:
 Push to `main`. Coolify auto-deploys if you've enabled the GitHub webhook
 (default for connected repos). Otherwise click **Deploy** in the UI.
 
-The shipped Dockerfile is multi-stage with a pruned production image — a
-typical rebuild is ~90 seconds after the first deploy (deps cache hits).
-
 ---
 
 ## What's NOT in this guide (yet)
@@ -183,8 +193,8 @@ typical rebuild is ~90 seconds after the first deploy (deps cache hits).
   WordPress site, plan a DNS cutover window. There's no scheduled-cutover
   pattern here — point DNS, wait for propagation, done. Old WordPress can
   be left running in parallel until you confirm the new site is healthy.
-- The booth intake (`apps/intake`) is a separate Next.js app and has its
-  own deploy story. This guide is marketing site only.
+- The expo booth, which runs on a laptop: see
+  [`docs/BOOTH_SETUP.md`](docs/BOOTH_SETUP.md).
 - Sitemap submission to Google Search Console, social card preview testing,
   and analytics wiring are post-launch tasks. The site already ships
   structured data (LocalBusiness JSON-LD) so it'll be discoverable
@@ -194,21 +204,13 @@ typical rebuild is ~90 seconds after the first deploy (deps cache hits).
 
 ## Troubleshooting
 
-**Healthcheck fails on first deploy.** Most often a missing
-`ADMIN_SESSION_SECRET`. The auth library throws at module load if it's
-blank. Check `Logs` for the actual exception.
+**Nobody can sign in.** Check that `ADMIN_PASSWORD` and
+`ADMIN_SESSION_SECRET` are set on the `api` service.
 
 **"Item must keep either a video URL or a thumbnail" errors in admin
 portfolio.** That's correct behaviour — the cross-field rule for the
 photo-only items feature. Either provide a video URL OR upload a thumbnail
 when adding/editing portfolio items.
 
-**Daniel's image doesn't load.** It's committed to the repo at
-`apps/site/public/images/daniel.jpg` — should ship with every build.
-If it's 404'ing, check that the build context in compose is correct
-(`./apps/site`) and that the Dockerfile copies `public/` into the
-runtime image (it does, at line 64).
-
-**SQLite "database is locked".** Shouldn't happen — WAL mode is enabled in
-`lib/db.ts`. If it does, restart the container; WAL files in `/data` will
+**SQLite "database is locked".** Shouldn't happen — the API uses WAL mode. If it does, restart the container; WAL files in `/data` will
 replay cleanly.

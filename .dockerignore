@@ -1,0 +1,14 @@
+# Only what the root Dockerfile copies.
+*
+!apps
+apps/*
+!apps/api
+!apps/web
+!scripts
+scripts/*
+!scripts/booth-entrypoint.sh
+**/node_modules
+**/.output
+**/.nitro
+**/.tanstack
+**/.env*

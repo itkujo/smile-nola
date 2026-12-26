@@ -64,15 +64,13 @@ apply, but being explicit is defensive against UI drift in the studio.
 
 | Layer | File | Purpose |
 | --- | --- | --- |
-| Types | `apps/site/src/lib/vsco/types.ts` | Hand-rolled TS types for Job, Contact, Order, etc. — only the fields we read or write. |
-| API client | `apps/site/src/lib/vsco/client.ts` | Tiny `fetch` wrapper, `X-API-KEY` header, 429 retry honoring Retry-After. |
-| Config | `apps/site/src/lib/vsco/config.ts` | Loads `vsco-config.json`, typed accessors. |
-| Mapping | `apps/site/src/lib/vsco/mappings.ts` | Pure functions InquiryRow / BuilderSubmissionRow → API bodies. |
-| Push | `apps/site/src/lib/vsco/push.ts` | Orchestration: gating, idempotency, audit logging. |
-| Bootstrap | `apps/site/scripts/vsco-bootstrap.ts` | One-shot script that names Job Types, creates custom fields, etc. |
-| Schema | `apps/site/src/lib/db.ts` | `qualified_at`, `vsco_entities`, `vsco_pushes` migrations + helpers. |
-| Admin UI | `apps/site/src/pages/admin/inquiries/[id].astro` | Mark Qualified button + sync history. |
-| Qualify API | `apps/site/src/pages/api/admin/inquiries/[id]/qualify.ts` | The button's POST endpoint. |
+| API client | `apps/api/internal/vsco/client.go` | HTTP wrapper, `X-API-KEY` header, 429 retry honoring Retry-After. |
+| Config | `apps/api/internal/vsco/config.go` | The studio's ids, from `vsco-config.json` beside it, which is built into the API. |
+| Mapping | `apps/api/internal/vsco/mappings.go` | Inquiry and submission rows → API bodies. |
+| Push | `apps/api/internal/vsco/push.go` | Orchestration: gating, idempotency, audit logging. |
+| Tables | `apps/api/internal/store` | `qualified_at`, `vsco_entities`, `vsco_pushes`. |
+| Admin UI | `apps/web/src/admin/Inquiry.tsx`, `Submission.tsx` | Mark Qualified and Push buttons, sync history. |
+| Bootstrap | `apps/site/scripts/vsco-bootstrap.ts` | One-shot script that names Job Types, creates custom fields, etc. Still in the old app, and only needed for a new studio. |
 
 ## Environment variables
 
@@ -82,10 +80,10 @@ apply, but being explicit is defensive against UI drift in the studio.
 | `VSCO_API_BASE` | no | `https://workspace.vsco.co/api/v2` | Override only if VSCO publishes a new base URL. The legacy `tave.io/v2` works but is unsupported. |
 | `VSCO_ENABLED` | yes | `0` (off) | Master kill switch. Set to `1`, `true`, `yes`, or `on` to allow outbound API calls. Until then, every push records a "skipped" audit row and returns without making any network calls. |
 | `SITE_PUBLIC_URL` | yes | `https://smilenola.com` | Public origin used in admin URLs included as `externalMappings.url`. |
-| `VSCO_CONFIG_PATH` | no | `<cwd>/vsco-config.json` | Override the config file path (handy for tests / CI). |
+| `VSCO_CONFIG_PATH` | no | built in | Use another studio config file. |
 
 The API key is stored in `apps/site/.env` (gitignored). In production it
-goes in Coolify's environment variable UI for the site app.
+goes in Coolify's environment variable UI.
 
 ## First-time setup
 
@@ -105,7 +103,8 @@ goes in Coolify's environment variable UI for the site app.
    ```
    This populates `apps/site/vsco-config.json` (gitignored) with the
    resolved ULIDs. The script is idempotent — re-running on an already
-   configured studio is a no-op.
+   configured studio is a no-op. Copy the result over
+   `apps/api/internal/vsco/vsco-config.json` and commit it.
 
 3. **Configure invoice automation in the VSCO UI**. The API generates
    invoices via `Order.dueDate` but does NOT email them. Set up a
@@ -163,7 +162,7 @@ client. Common cases:
 
 | Verdict | Cause | Where to look |
 | --- | --- | --- |
-| `skipped` + `notes: VSCO_ENABLED is not truthy` | Master switch off. | `apps/site/.env` |
+| `skipped` + `notes: VSCO_ENABLED is not truthy` | Master switch off. | `.env` |
 | `skipped` + `notes: inquiry not yet qualified` | Push attempted before Mark Qualified. | Admin button. |
 | `skipped` + `notes: no VSCO job exists for inquiry` | Builder push before inquiry qualified. | Qualify the inquiry first. |
 | `failed` + `http_status: 401` | API key wrong/expired/lacks scope. | Rotate key. |
@@ -243,15 +242,13 @@ Documented here so the next person doesn't have to relearn them:
 ## Testing
 
 ```sh
-cd apps/site
-pnpm test                                                  # 201 tests, all VSCO units included
-pnpm vitest run src/lib/vsco/                              # VSCO-only
-pnpm vitest run src/lib/vsco/__tests__/push.test.ts        # push layer integration
+cd apps/api
+go test ./internal/vsco/
 ```
 
-The push tests use a temp `SMILE_NOLA_DB_DIR` and mock `globalThis.fetch`
-so they never touch the real API. The bootstrap script's behavior on the
-live API is verified manually via `pnpm vsco:bootstrap:dry`.
+The push tests use a temporary database and a stand-in server, so they never
+touch the real API. The bootstrap script's behavior on the live API is verified
+manually via `pnpm vsco:bootstrap:dry` in `apps/site`.
 
 For live shape verification (read-only, won't write any data):
 
