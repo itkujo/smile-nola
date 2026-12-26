@@ -1,0 +1,105 @@
+/* Anchor variables on the host so each variant can swap surface,
+   accent, and text color without rewriting layout rules. */
+.site-banner {
+  --bn-surface: #18120a;
+  --bn-accent: var(--sn-gold);
+  --bn-text: var(--sn-ivory);
+  --bn-muted: rgba(248, 244, 234, 0.72);
+
+  position: relative;
+  z-index: 60; /* above SiteHeader (z:50) so it visibly stacks on top */
+  width: 100%;
+  background: var(--bn-surface);
+  color: var(--bn-text);
+  border-bottom: 1px solid var(--sn-gold-24);
+}
+.site-banner--gold {
+  --bn-surface: #18120a;
+  --bn-accent: var(--sn-gold);
+}
+.site-banner--champagne {
+  --bn-surface: #1a1612;
+  --bn-accent: var(--sn-champagne);
+}
+.site-banner--coral {
+  --bn-surface: #1a0f0d;
+  --bn-accent: #e89384; /* coral — local, not a brand token */
+  border-bottom-color: rgba(232, 147, 132, 0.32);
+}
+
+.site-banner__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px clamp(20px, 4vw, 56px);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.site-banner__message {
+  flex: 1;
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+.site-banner__text {
+  color: var(--bn-text);
+}
+.site-banner__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--bn-accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.7rem;
+  transition: opacity 200ms ease;
+  text-decoration: none;
+}
+.site-banner__link:hover,
+.site-banner__link:focus-visible {
+  opacity: 0.78;
+  outline: none;
+}
+.site-banner__arrow {
+  transition: transform 200ms ease;
+}
+.site-banner__link:hover .site-banner__arrow,
+.site-banner__link:focus-visible .site-banner__arrow {
+  transform: translateX(2px);
+}
+
+.site-banner__dismiss {
+  flex-shrink: 0;
+  background: transparent;
+  border: 0;
+  color: var(--bn-muted);
+  padding: 6px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease;
+}
+.site-banner__dismiss:hover,
+.site-banner__dismiss:focus-visible {
+  color: var(--bn-text);
+  background: rgba(255, 255, 255, 0.06);
+  outline: none;
+}
+
+/* When the inline script hides the banner, we still want the layout to
+   collapse cleanly — display:none, no transition (the user already
+   dismissed it once; we're just restoring that decision on next load). */
+.site-banner[hidden] {
+  display: none !important;
+}

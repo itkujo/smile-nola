@@ -1,0 +1,103 @@
+.site-header {
+  position: fixed;
+  /* --sn-banner-height tracks how much of the SiteBanner is still
+     visible in the viewport (updated per scroll frame by the banner's
+     inline script). When the banner has scrolled out — or isn't
+     rendered at all — this is 0 and the header sits flush at the top.
+     No `top` transition: this value updates per frame on scroll, so a
+     transition would visibly lag the natural document scroll. */
+  top: var(--sn-banner-height, 0px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px clamp(20px, 4vw, 56px);
+  transition:
+    background-color 280ms ease,
+    backdrop-filter 280ms ease,
+    border-color 280ms ease,
+    padding 280ms ease;
+  border-bottom: 1px solid transparent;
+}
+.site-header.is-scrolled {
+  background-color: rgba(5, 5, 5, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: var(--sn-gold-24);
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  line-height: 0;
+}
+
+.site-nav {
+  display: none;
+}
+@media (min-width: 900px) {
+  .site-nav {
+    display: block;
+  }
+}
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 32px;
+}
+.nav-link {
+  color: rgba(248, 244, 234, 0.78);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  transition: color 200ms ease;
+  position: relative;
+  padding: 6px 2px;
+}
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--sn-gold);
+  outline: none;
+}
+.nav-link.is-active {
+  color: var(--sn-gold);
+}
+.nav-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1px;
+  background: var(--sn-gold);
+}
+
+.inquire-btn {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--sn-gold-40);
+  color: var(--sn-ivory);
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition:
+    border-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease,
+    background-color 200ms ease;
+}
+.inquire-btn:hover,
+.inquire-btn:focus-visible {
+  border-color: var(--sn-gold);
+  color: var(--sn-gold);
+  box-shadow: 0 0 24px var(--sn-amber-40);
+  outline: none;
+}

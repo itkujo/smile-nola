@@ -1,0 +1,31 @@
+.deco-ornament {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--size);
+  height: var(--size);
+  transform: translate(-50%, -50%) rotate(0deg);
+  pointer-events: none;
+  z-index: 0;
+  opacity: var(--opacity);
+  animation: deco-rotate var(--spin) linear infinite;
+  will-change: transform;
+}
+.deco-ornament svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+@keyframes deco-rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .deco-ornament {
+    animation: none;
+  }
+}

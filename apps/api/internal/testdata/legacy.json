@@ -1,0 +1,2130 @@
+{
+ "inquiries": [
+  {
+   "id": 1,
+   "created_at": "2026-05-10 12:34:56",
+   "source": "contact",
+   "status": "new",
+   "first_name": "Thibault",
+   "last_name": "Kopp",
+   "email": "t@example.com",
+   "phone": "(504) 555-0100",
+   "preferred_contact": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "event_start": null,
+   "event_end": null,
+   "planner": null,
+   "budget_range": null,
+   "message": null,
+   "referral": null,
+   "collections_interested": null,
+   "collection_fields_json": null,
+   "notes": null,
+   "partner1_name": null,
+   "partner2_name": null,
+   "event_setting": null,
+   "poc_relationship": null,
+   "external_uuid": null,
+   "synced_at": null,
+   "source_legacy_id": null,
+   "deleted_at": null,
+   "qualified_at": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 42,
+   "created_at": "2026-05-10 12:34:56",
+   "source": "booth-expo",
+   "status": "new",
+   "first_name": "Christiana",
+   "last_name": "White",
+   "email": "t@example.com",
+   "phone": "(504) 555-0100",
+   "preferred_contact": "Text",
+   "event_date": "2027-01-31",
+   "event_type": "wedding",
+   "venue": " Marigny \"Opera\" House ",
+   "guest_count": null,
+   "event_start": null,
+   "event_end": null,
+   "planner": null,
+   "budget_range": null,
+   "message": null,
+   "referral": null,
+   "collections_interested": "[\"aurora\",\"smile\"]",
+   "collection_fields_json": null,
+   "notes": "line one\nline, two",
+   "partner1_name": "Christiana",
+   "partner2_name": "Sam O'Neil & <Co>",
+   "event_setting": "Outdoor — Covered",
+   "poc_relationship": "One of the couple",
+   "external_uuid": "11111111-2222-4333-8444-555555555555",
+   "synced_at": null,
+   "source_legacy_id": null,
+   "deleted_at": null,
+   "qualified_at": "2026-05-11 00:00:00",
+   "venue_street_address": "725 St Ferdinand St",
+   "venue_city": "New Orleans",
+   "venue_state": "LA",
+   "venue_postal_code": "70117",
+   "venue_country": "US",
+   "venue_latitude": 29.9,
+   "venue_longitude": -90.05
+  },
+  {
+   "id": 847,
+   "created_at": "2026-05-10 12:34:56",
+   "source": "collection-visionary",
+   "status": "new",
+   "first_name": "",
+   "last_name": "",
+   "email": "",
+   "phone": "+44 20 7946 0958",
+   "preferred_contact": "Phone",
+   "event_date": "2026-11-07",
+   "event_type": "corporate gala",
+   "venue": null,
+   "guest_count": 0,
+   "event_start": "4:30 PM",
+   "event_end": "0100",
+   "planner": "Dana",
+   "budget_range": "$5,000 — $15,000",
+   "message": "  Hello <b>there</b> & \"friends\"  ",
+   "referral": "Instagram",
+   "collections_interested": "[\"smile\",\"visionary\"]",
+   "collection_fields_json": "{\"visionary\":{\"zeta_first\":\"b\",\"alphaCase\":[\"x\",\"y\"],\"n\":3,\"t\":true,\"blank\":\"\"},\"smile\":{\"selected_package\":\"mirror-me\",\"guest_flow\":\"Lounge\"},\"other-thing\":{\"some_key\":\"v\"},\"bad\":\"str\"}",
+   "notes": null,
+   "partner1_name": "Alex",
+   "partner2_name": "Bo Diddley",
+   "event_setting": null,
+   "poc_relationship": "Planner",
+   "external_uuid": "11111111-2222-4333-8444-555555555555",
+   "synced_at": null,
+   "source_legacy_id": null,
+   "deleted_at": null,
+   "qualified_at": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 9,
+   "created_at": "2026-05-10 12:34:56",
+   "source": "contact",
+   "status": "new",
+   "first_name": "Al",
+   "last_name": "",
+   "email": "t@example.com",
+   "phone": "555-0100",
+   "preferred_contact": "email",
+   "event_date": null,
+   "event_type": "éclair party",
+   "venue": "Barn",
+   "guest_count": null,
+   "event_start": "4:30",
+   "event_end": "9 p.m.",
+   "planner": null,
+   "budget_range": "$25,000+",
+   "message": null,
+   "referral": null,
+   "collections_interested": "[\"resonance\"]",
+   "collection_fields_json": null,
+   "notes": null,
+   "partner1_name": "al smith",
+   "partner2_name": null,
+   "event_setting": null,
+   "poc_relationship": "Family",
+   "external_uuid": "11111111-2222-4333-8444-555555555555",
+   "synced_at": null,
+   "source_legacy_id": null,
+   "deleted_at": null,
+   "qualified_at": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  }
+ ],
+ "submissions": [
+  {
+   "id": 5,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"smile\",\"visionary\",\"digital-atelier\",\"aurora\",\"resonance\"],\"packages\":[{\"collectionId\":\"smile\",\"packageId\":\"memory-booth\"},{\"collectionId\":\"smile\",\"packageId\":\"mirror-me\"},{\"collectionId\":\"smile\",\"packageId\":\"mirror-me-all-night\"},{\"collectionId\":\"visionary\",\"packageId\":\"visionary-highlight\"},{\"collectionId\":\"visionary\",\"packageId\":\"visionary-signature\"},{\"collectionId\":\"digital-atelier\",\"packageId\":\"event-logo-brand\"},{\"collectionId\":\"digital-atelier\",\"packageId\":\"event-website-rsvp\"},{\"collectionId\":\"digital-atelier\",\"packageId\":\"premium-event-experience\"},{\"collectionId\":\"resonance\",\"packageId\":\"pa-package\"},{\"collectionId\":\"resonance\",\"packageId\":\"concert-package\"}],\"addons\":[{\"collectionId\":\"smile\",\"addonId\":\"smile-additional-hour\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"audio-guest-book\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"scrapbook-service\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"backdrop-hedge\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"backdrop-bayou\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"backdrop-basic\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"custom-props-pack\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"red-carpet\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"booth-uplighting\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"backdrop-vinyl\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"backdrop-tension\",\"qty\":2},{\"collectionId\":\"visionary\",\"addonId\":\"rehearsal-coverage\",\"qty\":2},{\"collectionId\":\"visionary\",\"addonId\":\"visionary-travel\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"extra-page\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"custom-integration\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"custom-domain-setup\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"digital-invite\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"printed-invite\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"menu-design\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"program-design\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"seating-chart\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"welcome-sign\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"bar-sign\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"rush-launch\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"post-event-gallery\",\"qty\":2},{\"collectionId\":\"digital-atelier\",\"addonId\":\"extra-revision\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"led-wall-experience\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"led-wall-expansion\",\"qty\":1},{\"collectionId\":\"aurora\",\"addonId\":\"led-wall-full\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"uplighting-apelabs\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"pin-spot-apelabs\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"neon-pix-apelabs\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"monogram-projection\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"dance-floor-lighting\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"hazer\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"lasers\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"moving-head-single\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"moving-head-4pkg\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"moving-head-8pkg\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"stage-section\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"stage-steps\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"stage-skirting\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"custom-visual-loop\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"slideshow-build\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"logo-loop\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"extra-operator-hour\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"early-setup\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"outdoor-complexity\",\"qty\":2},{\"collectionId\":\"aurora\",\"addonId\":\"power-distribution\",\"qty\":2},{\"collectionId\":\"resonance\",\"addonId\":\"ceremony-speaker\",\"qty\":2},{\"collectionId\":\"resonance\",\"addonId\":\"ceremony-wireless-mic\",\"qty\":2}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 6,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "invited-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": 42,
+   "invite_token": null,
+   "event_date": "2027-01-31",
+   "event_type": "Wedding",
+   "venue": "Marigny <Opera>",
+   "guest_count": 120,
+   "consultation_pref": "in_person",
+   "client_note": "Bring \"gold\" & <black>",
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[{\"collectionId\":\"smile\",\"packageId\":\"mirror-me\"}],\"addons\":[{\"collectionId\":\"smile\",\"addonId\":\"smile-additional-hour\",\"qty\":2},{\"collectionId\":\"smile\",\"addonId\":\"audio-guest-book\",\"qty\":1}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 7,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"aurora\"],\"packages\":[],\"addons\":[]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 8,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "invited-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": 42,
+   "invite_token": null,
+   "event_date": "2027-01-31",
+   "event_type": "Wedding",
+   "venue": "Marigny <Opera>",
+   "guest_count": 120,
+   "consultation_pref": "video",
+   "client_note": "Bring \"gold\" & <black>",
+   "selections_json": "{\"collections\":[\"resonance\"],\"packages\":[],\"addons\":[{\"collectionId\":\"resonance\",\"addonId\":\"ceremony-speaker\",\"qty\":1}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 9,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"nope\"],\"packages\":[],\"addons\":[]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 10,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "invited-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": 42,
+   "invite_token": null,
+   "event_date": "2027-01-31",
+   "event_type": "Wedding",
+   "venue": "Marigny <Opera>",
+   "guest_count": 120,
+   "consultation_pref": "none",
+   "client_note": "Bring \"gold\" & <black>",
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[{\"collectionId\":\"aurora\",\"packageId\":\"x\"}],\"addons\":[]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 11,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[{\"collectionId\":\"smile\",\"packageId\":\"x\"}],\"addons\":[]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 12,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "invited-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": 42,
+   "invite_token": null,
+   "event_date": "2027-01-31",
+   "event_type": "Wedding",
+   "venue": "Marigny <Opera>",
+   "guest_count": 120,
+   "consultation_pref": "in_person",
+   "client_note": "Bring \"gold\" & <black>",
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[],\"addons\":[{\"collectionId\":\"aurora\",\"addonId\":\"x\",\"qty\":1}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 13,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[],\"addons\":[{\"collectionId\":\"smile\",\"addonId\":\"x\",\"qty\":1}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 14,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "invited-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": 42,
+   "invite_token": null,
+   "event_date": "2027-01-31",
+   "event_type": "Wedding",
+   "venue": "Marigny <Opera>",
+   "guest_count": 120,
+   "consultation_pref": "video",
+   "client_note": "Bring \"gold\" & <black>",
+   "selections_json": "{\"collections\":[\"smile\"],\"packages\":[],\"addons\":[{\"collectionId\":\"smile\",\"addonId\":\"audio-guest-book\",\"qty\":0}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  },
+  {
+   "id": 15,
+   "created_at": "2026-12-20 01:02:03",
+   "status": "new",
+   "invoice_sent_at": null,
+   "source": "cold-builder",
+   "first_name": "Bo",
+   "last_name": "O'Dell",
+   "email": "bo@example.com",
+   "phone": "5045550100",
+   "inquiry_id": null,
+   "invite_token": null,
+   "event_date": null,
+   "event_type": null,
+   "venue": null,
+   "guest_count": null,
+   "consultation_pref": null,
+   "client_note": null,
+   "selections_json": "{\"collections\":[\"aurora\"],\"packages\":[],\"addons\":[{\"collectionId\":\"aurora\",\"addonId\":\"led-wall-expansion\",\"qty\":5}]}",
+   "fixed_subtotal_cents": 0,
+   "custom_quoted_json": null,
+   "warnings_json": null,
+   "notes": null,
+   "venue_street_address": null,
+   "venue_city": null,
+   "venue_state": null,
+   "venue_postal_code": null,
+   "venue_country": null,
+   "venue_latitude": null,
+   "venue_longitude": null
+  }
+ ],
+ "inquiryEmails": [
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Lead- #1 · Event · Thibault Kopp · TBD",
+   "text": "Project ID: 1\nProject Name: Event · Thibault Kopp · TBD #1\n\nNew lead — Smile NOLA\nCaptured:            2026-05-10 12:34:56\nSource:              contact\n\n--- CONTACT ---\nName:               Thibault Kopp\nEmail:              t@example.com\nPhone:              (504) 555-0100\nPreferred contact:  —\n\n--- EVENT ---\nEvent date:         —\nEvent type:         —\nVenue:              —\nGuest count:        —\nEvent start:        —\nEvent end:          —\nPlanner:            —\nBudget:             —\nCollections:        —\n\n--- BOOTH FIELDS ---\nPartner 1:          —\nPartner 2:          —\nEvent setting:      —\nPOC relationship:   —\n\n--- INTERNAL ---\nExternal UUID:      —\nSynced at:          —\nSource legacy id:   —\nReferral:           —\n\nView in admin: https://smile-nola.com/admin/inquiries/1",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 1\nProject Name: Event · Thibault Kopp · TBD #1</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new lead —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Thibault Kopp</div>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Contact</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">t@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">(504) 555-0100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Event</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event start</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event end</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Planner</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Budget</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Collections</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Booth fields</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Internal</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">contact</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Synced at</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source legacy id</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    \n    \n\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Inquiry #1 · 2026-05-10 12:34:56<br>\n      <a href=\"https://smile-nola.com/admin/inquiries/1\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "t@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Lead- #42 · Wedding · Christiana & Sam O'Neil & <Co> · 2027-01-31",
+   "text": "Project ID: 42\nProject Name: Wedding · Christiana & Sam O'Neil & <Co> · 2027-01-31 #42\n\nNew lead — Smile NOLA\nCaptured:            2026-05-10 12:34:56\nSource:              booth-expo\n\n--- CONTACT ---\nName:               Christiana White\nEmail:              t@example.com\nPhone:              (504) 555-0100\nPreferred contact:  Text\n\n--- EVENT ---\nEvent date:         2027-01-31\nEvent type:         wedding\nVenue:              Marigny \"Opera\" House\nGuest count:        —\nEvent start:        —\nEvent end:          —\nPlanner:            —\nBudget:             —\nCollections:        [\"aurora\",\"smile\"]\n\n--- BOOTH FIELDS ---\nPartner 1:          Christiana\nPartner 2:          Sam O'Neil & <Co>\nEvent setting:      Outdoor — Covered\nPOC relationship:   One of the couple\n\n--- INTERNAL ---\nExternal UUID:      11111111-2222-4333-8444-555555555555\nSynced at:          —\nSource legacy id:   —\nReferral:           —\n\n--- NOTES ---\nline one\nline, two\n\nView in admin: https://smile-nola.com/admin/inquiries/42",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 42\nProject Name: Wedding · Christiana &amp; Sam O&#39;Neil &amp; &lt;Co&gt; · 2027-01-31 #42</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new lead —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Christiana White</div>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Contact</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">t@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">(504) 555-0100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Text</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Event</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &quot;Opera&quot; House</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event start</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event end</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Planner</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Budget</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Collections</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">[&quot;aurora&quot;,&quot;smile&quot;]</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Booth fields</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Christiana</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Sam O&#39;Neil &amp; &lt;Co&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Outdoor — Covered</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">One of the couple</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Internal</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">booth-expo</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Synced at</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source legacy id</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    \n    <div style=\"margin-top:18px;padding-top:18px;border-top:1px solid #D4AF3733\">\n      <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Notes</div>\n      <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">line one\nline, two</div>\n    </div>\n\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Inquiry #42 · 2026-05-10 12:34:56<br>\n      <a href=\"https://smile-nola.com/admin/inquiries/42\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "t@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Lead- #847 · Corporate gala · Alex & Bo Diddley · 2026-11-07",
+   "text": "Project ID: 847\nProject Name: Corporate gala · Alex & Bo Diddley · 2026-11-07 #847\n\nNew lead — Smile NOLA\nCaptured:            2026-05-10 12:34:56\nSource:              collection-visionary\n\n--- CONTACT ---\nName:               —\nEmail:              —\nPhone:              +44 20 7946 0958\nPreferred contact:  Phone\n\n--- EVENT ---\nEvent date:         2026-11-07\nEvent type:         corporate gala\nVenue:              —\nGuest count:        0\nEvent start:        4:30 PM\nEvent end:          0100\nPlanner:            Dana\nBudget:             $5,000 — $15,000\nCollections:        [\"smile\",\"visionary\"]\n\n--- BOOTH FIELDS ---\nPartner 1:          Alex\nPartner 2:          Bo Diddley\nEvent setting:      —\nPOC relationship:   Planner\n\n--- INTERNAL ---\nExternal UUID:      11111111-2222-4333-8444-555555555555\nSynced at:          —\nSource legacy id:   —\nReferral:           Instagram\n\n--- MESSAGE ---\n  Hello <b>there</b> & \"friends\"  \n\nView in admin: https://smile-nola.com/admin/inquiries/847",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 847\nProject Name: Corporate gala · Alex &amp; Bo Diddley · 2026-11-07 #847</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new lead —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">(unknown)</div>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Contact</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">+44 20 7946 0958</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Phone</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Event</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-11-07</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">corporate gala</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">0</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event start</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">4:30 PM</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event end</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">0100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Planner</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Dana</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Budget</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">$5,000 — $15,000</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Collections</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">[&quot;smile&quot;,&quot;visionary&quot;]</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Booth fields</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Alex</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Bo Diddley</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Planner</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Internal</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">collection-visionary</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Synced at</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source legacy id</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Instagram</td></tr>\n    </table>\n\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n      <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Message</div>\n      <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">  Hello &lt;b&gt;there&lt;/b&gt; &amp; &quot;friends&quot;  </div>\n    </div>\n    \n\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Inquiry #847 · 2026-05-10 12:34:56<br>\n      <a href=\"https://smile-nola.com/admin/inquiries/847\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": ""
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Lead- #9 · Éclair party · al smith · TBD",
+   "text": "Project ID: 9\nProject Name: Éclair party · al smith · TBD #9\n\nNew lead — Smile NOLA\nCaptured:            2026-05-10 12:34:56\nSource:              contact\n\n--- CONTACT ---\nName:               Al\nEmail:              t@example.com\nPhone:              555-0100\nPreferred contact:  email\n\n--- EVENT ---\nEvent date:         —\nEvent type:         éclair party\nVenue:              Barn\nGuest count:        —\nEvent start:        4:30\nEvent end:          9 p.m.\nPlanner:            —\nBudget:             $25,000+\nCollections:        [\"resonance\"]\n\n--- BOOTH FIELDS ---\nPartner 1:          al smith\nPartner 2:          —\nEvent setting:      —\nPOC relationship:   Family\n\n--- INTERNAL ---\nExternal UUID:      11111111-2222-4333-8444-555555555555\nSynced at:          —\nSource legacy id:   —\nReferral:           —\n\nView in admin: https://smile-nola.com/admin/inquiries/9",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 9\nProject Name: Éclair party · al smith · TBD #9</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new lead —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Al</div>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Contact</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">t@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">555-0100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">email</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Event</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">éclair party</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Barn</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event start</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">4:30</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event end</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">9 p.m.</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Planner</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Budget</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">$25,000+</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Collections</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">[&quot;resonance&quot;]</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Booth fields</div>\n    <table style=\"border-collapse:collapse;width:100%;margin-bottom:18px\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">al smith</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Family</td></tr>\n    </table>\n\n    <div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px\">Internal</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">contact</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Synced at</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source legacy id</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n    </table>\n\n    \n    \n\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Inquiry #9 · 2026-05-10 12:34:56<br>\n      <a href=\"https://smile-nola.com/admin/inquiries/9\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "t@example.com"
+  }
+ ],
+ "computed": [
+  {
+   "ok": true,
+   "fixedSubtotalCents": 5313900,
+   "customQuoted": [
+    {
+     "collectionId": "visionary",
+     "addonId": "visionary-travel",
+     "label": "Travel Fee",
+     "startingPriceCents": null
+    },
+    {
+     "collectionId": "aurora",
+     "addonId": "monogram-projection",
+     "label": "Interactive Monogram Projection",
+     "startingPriceCents": 50000
+    },
+    {
+     "collectionId": "aurora",
+     "addonId": "lasers",
+     "label": "Lasers",
+     "startingPriceCents": 75000
+    },
+    {
+     "collectionId": "aurora",
+     "addonId": "outdoor-complexity",
+     "label": "Outdoor / Covered Setup Complexity",
+     "startingPriceCents": null
+    },
+    {
+     "collectionId": "aurora",
+     "addonId": "power-distribution",
+     "label": "Power Distribution Support",
+     "startingPriceCents": null
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "ok": true,
+   "fixedSubtotalCents": 147000,
+   "customQuoted": [],
+   "warnings": []
+  },
+  {
+   "ok": true,
+   "fixedSubtotalCents": 0,
+   "customQuoted": [],
+   "warnings": [
+    {
+     "code": "project-minimum-not-met",
+     "message": "This selection requires a $2,000 total Smile NOLA project minimum. Add a package from another collection, or expand this one, to clear the floor."
+    }
+   ]
+  },
+  {
+   "ok": true,
+   "fixedSubtotalCents": 35000,
+   "customQuoted": [],
+   "warnings": []
+  },
+  {
+   "ok": false,
+   "error": "unknown_collection",
+   "details": "nope"
+  },
+  {
+   "ok": false,
+   "error": "unknown_selection",
+   "details": "package x belongs to unselected collection aurora"
+  },
+  {
+   "ok": false,
+   "error": "unknown_selection",
+   "details": "package x"
+  },
+  {
+   "ok": false,
+   "error": "unknown_selection",
+   "details": "addon x belongs to unselected collection aurora"
+  },
+  {
+   "ok": false,
+   "error": "unknown_selection",
+   "details": "addon x"
+  },
+  {
+   "ok": false,
+   "error": "invalid_qty",
+   "details": "audio-guest-book qty=0"
+  },
+  {
+   "ok": false,
+   "error": "qty_exceeds_max",
+   "details": "led-wall-expansion qty=5 max=4"
+  }
+ ],
+ "builderEmails": [
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #5 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 5\nProject Name: Event Build · Bo O'Dell · TBD #5\nStarting investment: $53,139\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n\n[The Smile Collection]\n  · The Memory Booth — $695\n  · The Mirror Me Experience — $895\n  · The Mirror Me Experience, All Night — $1,195\n  · Additional Service Time — qty 2 × $150 = $300\n  · Audio Guest Book — Cherish the Beep — qty 2 × $275 = $550\n  · Scrapbook Service + Album — qty 2 × $150 = $300\n  · Hedge Wall Backdrop — qty 2 × $300 = $600\n  · Bayou Fairy Tale Backdrop — qty 2 × $250 = $500\n  · Basic Black or White Backdrop — qty 2 × $200 = $400\n  · Custom Props / Signs — Pack of 5 — qty 2 × $100 = $200\n  · Red Carpet & Stanchions — qty 2 × $150 = $300\n  · Photo Booth Area Uplighting — qty 2 × $175 = $350\n  · Custom 8×8 Vinyl Backdrop — qty 2 × $300 = $600\n  · Custom 8×8 Tension-Fabric Backdrop — qty 2 × $450 = $900\n\n[The Visionary Suite]\n  · Visionary Highlight Film — $1,500\n  · Visionary Signature Film — $2,500\n  · Rehearsal Dinner Coverage — qty 2 × $500 = $1,000\n  · Travel Fee — custom quoted (qty 2)\n\n[The Digital Atelier]\n  · Event Logo & Brand Design — $500\n  · Event Website & RSVP — $1,500\n  · Premium Event Website & Guest Experience — $2,500\n  · Additional website page / section — qty 2 × $250 = $500\n  · Custom Integration Setup — qty 2 × $350 = $700\n  · Custom domain setup — qty 2 × $150 = $300\n  · Digital invitation design — qty 2 × $350 = $700\n  · Printed invitation design file — qty 2 × $350 = $700\n  · Menu design — qty 2 × $150 = $300\n  · Program design — qty 2 × $250 = $500\n  · Seating chart design — qty 2 × $250 = $500\n  · Welcome sign design — qty 2 × $150 = $300\n  · Bar / signature drink sign design — qty 2 × $125 = $250\n  · Rush launch — qty 2 × $500 = $1,000\n  · Post-event gallery page — qty 2 × $350 = $700\n  · Additional design revision round — qty 2 × $150 = $300\n\n[The Aurora Collection]\n  · LED Video Wall Experience — qty 2 × $3,000 = $6,000\n  · LED Wall Expansion — $500\n  · Full LED Wall Experience — qty 2 × $5,000 = $10,000\n  · ApeLabs Wireless Uplighting — qty 2 × $50 = $100\n  · ApeLabs Pin Spot Lighting — qty 2 × $75 = $150\n  · ApeLabs Neon Pix — qty 2 × $50 = $100\n  · Interactive Monogram Projection — starts at $500 (qty 2)\n  · Dance Floor Lighting Package — qty 2 × $750 = $1,500\n  · Hazers — qty 2 × $250 = $500\n  · Lasers — starts at $750 (qty 2)\n  · Moving Heads — qty 2 × $150 = $300\n  · Moving Heads Package — 4 Fixtures — qty 2 × $500 = $1,000\n  · Moving Heads Package — 8 Fixtures — qty 2 × $900 = $1,800\n  · Staging — 4×8 Section — qty 2 × $125 = $250\n  · Stage Steps — qty 2 × $75 = $150\n  · Stage Skirting — qty 2 × $2 = $4\n  · Custom Visual Loop — qty 2 × $500 = $1,000\n  · Slideshow Build — qty 2 × $350 = $700\n  · Logo Loop / Branded Motion Background — qty 2 × $350 = $700\n  · Extra Operator Hour — qty 2 × $125 = $250\n  · Additional Load-In / Early Setup — qty 2 × $250 = $500\n  · Outdoor / Covered Setup Complexity — custom quoted (qty 2)\n  · Power Distribution Support — custom quoted (qty 2)\n\n[The Resonance Series]\n  · PA Package — $600\n  · Concert Package — starts at $2,000\n  · Ceremony Speaker À La Carte — qty 2 × $350 = $700\n  · Optional wireless microphone — qty 2 × $150 = $300\n\nStarting investment: $53,139\n\n-- Quoted separately --\n  · Travel Fee — custom quoted\n  · Interactive Monogram Projection — starts at $500\n  · Lasers — starts at $750\n  · Outdoor / Covered Setup Complexity — custom quoted\n  · Power Distribution Support — custom quoted\n\nSubmission #5. View at: https://smile-nola.com/admin/package-builder/5",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 5\nProject Name: Event Build · Bo O&#39;Dell · TBD #5</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · $53,139 starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Smile Collection</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>The Memory Booth</span> <span style=\"color:#9C8A6A\">— $695</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>The Mirror Me Experience</span> <span style=\"color:#9C8A6A\">— $895</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>The Mirror Me Experience, All Night</span> <span style=\"color:#9C8A6A\">— $1,195</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Additional Service Time</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Audio Guest Book — Cherish the Beep</span> <span style=\"color:#9C8A6A\">— qty 2 × $275 = $550</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Scrapbook Service + Album</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Hedge Wall Backdrop</span> <span style=\"color:#9C8A6A\">— qty 2 × $300 = $600</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Bayou Fairy Tale Backdrop</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Basic Black or White Backdrop</span> <span style=\"color:#9C8A6A\">— qty 2 × $200 = $400</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom Props / Signs — Pack of 5</span> <span style=\"color:#9C8A6A\">— qty 2 × $100 = $200</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Red Carpet &amp; Stanchions</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Photo Booth Area Uplighting</span> <span style=\"color:#9C8A6A\">— qty 2 × $175 = $350</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom 8×8 Vinyl Backdrop</span> <span style=\"color:#9C8A6A\">— qty 2 × $300 = $600</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom 8×8 Tension-Fabric Backdrop</span> <span style=\"color:#9C8A6A\">— qty 2 × $450 = $900</span></li></ul>\n</div><div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Visionary Suite</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Visionary Highlight Film</span> <span style=\"color:#9C8A6A\">— $1,500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Visionary Signature Film</span> <span style=\"color:#9C8A6A\">— $2,500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Rehearsal Dinner Coverage</span> <span style=\"color:#9C8A6A\">— qty 2 × $500 = $1,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Travel Fee</span> <span style=\"color:#9C8A6A\">— custom quoted (qty 2)</span></li></ul>\n</div><div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Digital Atelier</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Event Logo &amp; Brand Design</span> <span style=\"color:#9C8A6A\">— $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Event Website &amp; RSVP</span> <span style=\"color:#9C8A6A\">— $1,500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Premium Event Website &amp; Guest Experience</span> <span style=\"color:#9C8A6A\">— $2,500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Additional website page / section</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom Integration Setup</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom domain setup</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Digital invitation design</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Printed invitation design file</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Menu design</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Program design</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Seating chart design</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Welcome sign design</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Bar / signature drink sign design</span> <span style=\"color:#9C8A6A\">— qty 2 × $125 = $250</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Rush launch</span> <span style=\"color:#9C8A6A\">— qty 2 × $500 = $1,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Post-event gallery page</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Additional design revision round</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li></ul>\n</div><div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Aurora Collection</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>LED Video Wall Experience</span> <span style=\"color:#9C8A6A\">— qty 2 × $3,000 = $6,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>LED Wall Expansion</span> <span style=\"color:#9C8A6A\">— $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Full LED Wall Experience</span> <span style=\"color:#9C8A6A\">— qty 2 × $5,000 = $10,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>ApeLabs Wireless Uplighting</span> <span style=\"color:#9C8A6A\">— qty 2 × $50 = $100</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>ApeLabs Pin Spot Lighting</span> <span style=\"color:#9C8A6A\">— qty 2 × $75 = $150</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>ApeLabs Neon Pix</span> <span style=\"color:#9C8A6A\">— qty 2 × $50 = $100</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Interactive Monogram Projection</span> <span style=\"color:#9C8A6A\">— starts at $500 (qty 2)</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Dance Floor Lighting Package</span> <span style=\"color:#9C8A6A\">— qty 2 × $750 = $1,500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Hazers</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Lasers</span> <span style=\"color:#9C8A6A\">— starts at $750 (qty 2)</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Moving Heads</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Moving Heads Package — 4 Fixtures</span> <span style=\"color:#9C8A6A\">— qty 2 × $500 = $1,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Moving Heads Package — 8 Fixtures</span> <span style=\"color:#9C8A6A\">— qty 2 × $900 = $1,800</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Staging — 4×8 Section</span> <span style=\"color:#9C8A6A\">— qty 2 × $125 = $250</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Stage Steps</span> <span style=\"color:#9C8A6A\">— qty 2 × $75 = $150</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Stage Skirting</span> <span style=\"color:#9C8A6A\">— qty 2 × $2 = $4</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Custom Visual Loop</span> <span style=\"color:#9C8A6A\">— qty 2 × $500 = $1,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Slideshow Build</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Logo Loop / Branded Motion Background</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Extra Operator Hour</span> <span style=\"color:#9C8A6A\">— qty 2 × $125 = $250</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Additional Load-In / Early Setup</span> <span style=\"color:#9C8A6A\">— qty 2 × $250 = $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Outdoor / Covered Setup Complexity</span> <span style=\"color:#9C8A6A\">— custom quoted (qty 2)</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Power Distribution Support</span> <span style=\"color:#9C8A6A\">— custom quoted (qty 2)</span></li></ul>\n</div><div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Resonance Series</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>PA Package</span> <span style=\"color:#9C8A6A\">— $600</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Concert Package</span> <span style=\"color:#9C8A6A\">— starts at $2,000</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Ceremony Speaker À La Carte</span> <span style=\"color:#9C8A6A\">— qty 2 × $350 = $700</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Optional wireless microphone</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li></ul>\n</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">Starting investment</div>\n        <div style=\"color:#D4AF37;font-size:22px\">$53,139</div>\n      </div>\n    <div style=\"margin-top:20px\">\n          <div style=\"color:#9C8A6A;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">Quoted separately</div>\n          <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\">Travel Fee <span style=\"color:#9C8A6A\">— custom quoted</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\">Interactive Monogram Projection <span style=\"color:#9C8A6A\">— starts at $500</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\">Lasers <span style=\"color:#9C8A6A\">— starts at $750</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\">Outdoor / Covered Setup Complexity <span style=\"color:#9C8A6A\">— custom quoted</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\">Power Distribution Support <span style=\"color:#9C8A6A\">— custom quoted</span></li></ul>\n        </div>\n    \n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #5 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/5\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #5 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/5\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #6 · Wedding Build · Alex & Bo Diddley · 2027-01-31",
+   "text": "Project ID: 6\nProject Name: Wedding Build · Alex & Bo Diddley · 2027-01-31 #6\nStarting investment: $1,470\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   invited-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\nLinked to:   inquiry #42\n\n-- Event --\nEvent date:  2027-01-31\nEvent type:  Wedding\nVenue:       Marigny <Opera>\nGuest count: 120\nConsultation: In-person walkthrough — for complex production setups.\n\n-- Selected experience --\n\n[The Smile Collection]\n  · The Mirror Me Experience — $895\n  · Additional Service Time — qty 2 × $150 = $300\n  · Audio Guest Book — Cherish the Beep — $275\n\nStarting investment: $1,470\n\n-- Note from client --\nBring \"gold\" & <black>\n\nSubmission #6. View at: https://smile-nola.com/admin/package-builder/6\n\n--- LINKED INQUIRY (#847) ---\nCaptured:           2026-05-10 12:34:56\nSource:             collection-visionary\nPartner 1:          Alex\nPartner 2:          Bo Diddley\nEvent setting:      —\nPOC relationship:   Planner\nPreferred contact:  Phone\nReferral:           Instagram\nExternal UUID:      11111111-2222-4333-8444-555555555555\n\nInquiry message:\n  Hello <b>there</b> & \"friends\"  ",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 6\nProject Name: Wedding Build · Alex &amp; Bo Diddley · 2027-01-31 #6</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · $1,470 starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">invited-builder</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Linked inquiry</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">#42</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &lt;Opera&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">120</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">In-person walkthrough — for complex production setups.</td></tr>\n    </table>\n    <div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Smile Collection</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>The Mirror Me Experience</span> <span style=\"color:#9C8A6A\">— $895</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Additional Service Time</span> <span style=\"color:#9C8A6A\">— qty 2 × $150 = $300</span></li><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Audio Guest Book — Cherish the Beep</span> <span style=\"color:#9C8A6A\">— $275</span></li></ul>\n</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">Starting investment</div>\n        <div style=\"color:#D4AF37;font-size:22px\">$1,470</div>\n      </div>\n    \n    \n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Note from client</div>\n        <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">Bring &quot;gold&quot; &amp; &lt;black&gt;</div>\n      </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #6 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/6\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Linked inquiry #847</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Captured</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-05-10 12:34:56</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">collection-visionary</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Alex</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Bo Diddley</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Planner</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Phone</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Instagram</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n    </table>\n    <div style=\"margin-top:12px\"><div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:4px\">Inquiry message</div><div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">  Hello &lt;b&gt;there&lt;/b&gt; &amp; &quot;friends&quot;  </div></div>\n    \n  </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #6 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/6\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #7 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 7\nProject Name: Event Build · Bo O'Dell · TBD #7\nStarting investment: $0\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: $0\n\n-- Warnings --\n  · This selection requires a $2,000 total Smile NOLA project minimum. Add a package from another collection, or expand this one, to clear the floor.\n\nSubmission #7. View at: https://smile-nola.com/admin/package-builder/7",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 7\nProject Name: Event Build · Bo O&#39;Dell · TBD #7</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · $0 starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">Starting investment</div>\n        <div style=\"color:#D4AF37;font-size:22px\">$0</div>\n      </div>\n    \n    <div style=\"margin-top:20px;padding:14px 16px;border-left:3px solid #E07A6B;background:#1a0e0c;color:#F6E7C8;font-size:13px;line-height:1.5\"><div>This selection requires a $2,000 total Smile NOLA project minimum. Add a package from another collection, or expand this one, to clear the floor.</div></div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #7 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/7\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #7 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/7\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #8 · Wedding Build · Christiana & Sam O'Neil & <Co> · 2027-01-31",
+   "text": "Project ID: 8\nProject Name: Wedding Build · Christiana & Sam O'Neil & <Co> · 2027-01-31 #8\nStarting investment: $350\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   invited-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\nLinked to:   inquiry #42\n\n-- Event --\nEvent date:  2027-01-31\nEvent type:  Wedding\nVenue:       Marigny <Opera>\nGuest count: 120\nConsultation: Quick video call — we'll send a Google Meet link.\n\n-- Selected experience --\n\n[The Resonance Series]\n  · Ceremony Speaker À La Carte — $350\n\nStarting investment: $350\n\n-- Note from client --\nBring \"gold\" & <black>\n\nSubmission #8. View at: https://smile-nola.com/admin/package-builder/8\n\n--- LINKED INQUIRY (#42) ---\nCaptured:           2026-05-10 12:34:56\nSource:             booth-expo\nPartner 1:          Christiana\nPartner 2:          Sam O'Neil & <Co>\nEvent setting:      Outdoor — Covered\nPOC relationship:   One of the couple\nPreferred contact:  Text\nReferral:           —\nExternal UUID:      11111111-2222-4333-8444-555555555555\n\nInquiry notes:\nline one\nline, two",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 8\nProject Name: Wedding Build · Christiana &amp; Sam O&#39;Neil &amp; &lt;Co&gt; · 2027-01-31 #8</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · $350 starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">invited-builder</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Linked inquiry</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">#42</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &lt;Opera&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">120</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Quick video call — we&#39;ll send a Google Meet link.</td></tr>\n    </table>\n    <div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Resonance Series</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Ceremony Speaker À La Carte</span> <span style=\"color:#9C8A6A\">— $350</span></li></ul>\n</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">Starting investment</div>\n        <div style=\"color:#D4AF37;font-size:22px\">$350</div>\n      </div>\n    \n    \n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Note from client</div>\n        <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">Bring &quot;gold&quot; &amp; &lt;black&gt;</div>\n      </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #8 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/8\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Linked inquiry #42</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Captured</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-05-10 12:34:56</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">booth-expo</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Christiana</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Sam O&#39;Neil &amp; &lt;Co&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Outdoor — Covered</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">One of the couple</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Text</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n    </table>\n    \n    <div style=\"margin-top:12px\"><div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:4px\">Inquiry notes</div><div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">line one\nline, two</div></div>\n  </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #8 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/8\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #9 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 9\nProject Name: Event Build · Bo O'Dell · TBD #9\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: (recompute failed — unknown_collection)\n\nSubmission #9. View at: https://smile-nola.com/admin/package-builder/9",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 9\nProject Name: Event Build · Bo O&#39;Dell · TBD #9</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: unknown_collection</div>\n    \n    \n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #9 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/9\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #9 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/9\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #10 · Wedding Build · al smith · 2027-01-31",
+   "text": "Project ID: 10\nProject Name: Wedding Build · al smith · 2027-01-31 #10\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   invited-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\nLinked to:   inquiry #42\n\n-- Event --\nEvent date:  2027-01-31\nEvent type:  Wedding\nVenue:       Marigny <Opera>\nGuest count: 120\nConsultation: No call needed — details above are enough.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: (recompute failed — unknown_selection)\n\n-- Note from client --\nBring \"gold\" & <black>\n\nSubmission #10. View at: https://smile-nola.com/admin/package-builder/10\n\n--- LINKED INQUIRY (#9) ---\nCaptured:           2026-05-10 12:34:56\nSource:             contact\nPartner 1:          al smith\nPartner 2:          —\nEvent setting:      —\nPOC relationship:   Family\nPreferred contact:  email\nReferral:           —\nExternal UUID:      11111111-2222-4333-8444-555555555555",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 10\nProject Name: Wedding Build · al smith · 2027-01-31 #10</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">invited-builder</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Linked inquiry</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">#42</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &lt;Opera&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">120</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">No call needed — details above are enough.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: unknown_selection</div>\n    \n    \n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Note from client</div>\n        <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">Bring &quot;gold&quot; &amp; &lt;black&gt;</div>\n      </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #10 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/10\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Linked inquiry #9</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Captured</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-05-10 12:34:56</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">contact</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">al smith</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Family</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">email</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n    </table>\n    \n    \n  </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #10 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/10\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #11 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 11\nProject Name: Event Build · Bo O'Dell · TBD #11\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: (recompute failed — unknown_selection)\n\nSubmission #11. View at: https://smile-nola.com/admin/package-builder/11",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 11\nProject Name: Event Build · Bo O&#39;Dell · TBD #11</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: unknown_selection</div>\n    \n    \n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #11 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/11\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #11 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/11\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #12 · Wedding Build · Alex & Bo Diddley · 2027-01-31",
+   "text": "Project ID: 12\nProject Name: Wedding Build · Alex & Bo Diddley · 2027-01-31 #12\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   invited-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\nLinked to:   inquiry #42\n\n-- Event --\nEvent date:  2027-01-31\nEvent type:  Wedding\nVenue:       Marigny <Opera>\nGuest count: 120\nConsultation: In-person walkthrough — for complex production setups.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: (recompute failed — unknown_selection)\n\n-- Note from client --\nBring \"gold\" & <black>\n\nSubmission #12. View at: https://smile-nola.com/admin/package-builder/12\n\n--- LINKED INQUIRY (#847) ---\nCaptured:           2026-05-10 12:34:56\nSource:             collection-visionary\nPartner 1:          Alex\nPartner 2:          Bo Diddley\nEvent setting:      —\nPOC relationship:   Planner\nPreferred contact:  Phone\nReferral:           Instagram\nExternal UUID:      11111111-2222-4333-8444-555555555555\n\nInquiry message:\n  Hello <b>there</b> & \"friends\"  ",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 12\nProject Name: Wedding Build · Alex &amp; Bo Diddley · 2027-01-31 #12</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">invited-builder</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Linked inquiry</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">#42</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &lt;Opera&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">120</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">In-person walkthrough — for complex production setups.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: unknown_selection</div>\n    \n    \n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Note from client</div>\n        <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">Bring &quot;gold&quot; &amp; &lt;black&gt;</div>\n      </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #12 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/12\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Linked inquiry #847</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Captured</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-05-10 12:34:56</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">collection-visionary</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Alex</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Bo Diddley</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Planner</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Phone</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Instagram</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n    </table>\n    <div style=\"margin-top:12px\"><div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:4px\">Inquiry message</div><div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">  Hello &lt;b&gt;there&lt;/b&gt; &amp; &quot;friends&quot;  </div></div>\n    \n  </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #12 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/12\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #13 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 13\nProject Name: Event Build · Bo O'Dell · TBD #13\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n(no selections)\n\nStarting investment: (recompute failed — unknown_selection)\n\nSubmission #13. View at: https://smile-nola.com/admin/package-builder/13",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 13\nProject Name: Event Build · Bo O&#39;Dell · TBD #13</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px;color:#B8B2A5;font-size:14px\">(no selections)</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: unknown_selection</div>\n    \n    \n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #13 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/13\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #13 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/13\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #14 · Wedding Build · Christiana & Sam O'Neil & <Co> · 2027-01-31",
+   "text": "Project ID: 14\nProject Name: Wedding Build · Christiana & Sam O'Neil & <Co> · 2027-01-31 #14\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   invited-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\nLinked to:   inquiry #42\n\n-- Event --\nEvent date:  2027-01-31\nEvent type:  Wedding\nVenue:       Marigny <Opera>\nGuest count: 120\nConsultation: Quick video call — we'll send a Google Meet link.\n\n-- Selected experience --\n\n[The Smile Collection]\n  · Audio Guest Book — Cherish the Beep — $275\n\nStarting investment: (recompute failed — invalid_qty)\n\n-- Note from client --\nBring \"gold\" & <black>\n\nSubmission #14. View at: https://smile-nola.com/admin/package-builder/14\n\n--- LINKED INQUIRY (#42) ---\nCaptured:           2026-05-10 12:34:56\nSource:             booth-expo\nPartner 1:          Christiana\nPartner 2:          Sam O'Neil & <Co>\nEvent setting:      Outdoor — Covered\nPOC relationship:   One of the couple\nPreferred contact:  Text\nReferral:           —\nExternal UUID:      11111111-2222-4333-8444-555555555555\n\nInquiry notes:\nline one\nline, two",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 14\nProject Name: Wedding Build · Christiana &amp; Sam O&#39;Neil &amp; &lt;Co&gt; · 2027-01-31 #14</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">invited-builder</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Linked inquiry</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">#42</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event date</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2027-01-31</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event type</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Wedding</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Venue</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Marigny &lt;Opera&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Guest count</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">120</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Quick video call — we&#39;ll send a Google Meet link.</td></tr>\n    </table>\n    <div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Smile Collection</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>Audio Guest Book — Cherish the Beep</span> <span style=\"color:#9C8A6A\">— $275</span></li></ul>\n</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: invalid_qty</div>\n    \n    \n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n        <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Note from client</div>\n        <div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">Bring &quot;gold&quot; &amp; &lt;black&gt;</div>\n      </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #14 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/14\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    <div style=\"margin-top:24px;padding-top:24px;border-top:1px solid #D4AF3733\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px\">Linked inquiry #42</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Captured</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">2026-05-10 12:34:56</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">booth-expo</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 1</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Christiana</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Partner 2</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Sam O&#39;Neil &amp; &lt;Co&gt;</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Event setting</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Outdoor — Covered</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">POC relationship</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">One of the couple</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Preferred contact</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Text</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Referral</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">—</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">External UUID</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">11111111-2222-4333-8444-555555555555</td></tr>\n    </table>\n    \n    <div style=\"margin-top:12px\"><div style=\"color:#B8B2A5;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:4px\">Inquiry notes</div><div style=\"color:#F6E7C8;line-height:1.6;white-space:pre-wrap\">line one\nline, two</div></div>\n  </div>\n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #14 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/14\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  },
+  {
+   "from": "Smile NOLA <onboarding@resend.dev>",
+   "to": "ops@example.com",
+   "subject": "-Builder- #15 · Event Build · Bo O'Dell · TBD",
+   "text": "Project ID: 15\nProject Name: Event Build · Bo O'Dell · TBD #15\nStarting investment: —\nNew package builder submission — Smile NOLA\nCaptured: 2026-12-20 01:02:03\nSource:   cold-builder\n\nName:        Bo O'Dell\nEmail:       bo@example.com\nPhone:       5045550100\n\n-- Event --\nConsultation: Not specified.\n\n-- Selected experience --\n\n[The Aurora Collection]\n  · LED Wall Expansion — qty 5 × $500 = $2,500\n\nStarting investment: (recompute failed — qty_exceeds_max)\n\nSubmission #15. View at: https://smile-nola.com/admin/package-builder/15",
+   "html": "<!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:680px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <pre style=\"margin:0 0 22px;padding:14px 16px;background:#050505;border:1px solid #D4AF3744;color:#F6E7C8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;word-break:break-word\">Project ID: 15\nProject Name: Event Build · Bo O&#39;Dell · TBD #15</pre>\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— builder submission · — starting —</div>\n    <div style=\"font-size:14px;color:#F6E7C8;margin-bottom:18px\">\n      <!doctype html>\n<html><body style=\"margin:0;padding:32px;background:#050505;color:#F8F4EA;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">\n  <div style=\"max-width:620px;margin:0 auto;background:#111111;border:1px solid #D4AF37;padding:32px\">\n    <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:6px\">— new package builder submission —</div>\n    <div style=\"color:#D4AF37;font-size:24px;line-height:1.1;margin-bottom:24px\">Bo O&#39;Dell</div>\n    <table style=\"border-collapse:collapse;width:100%\">\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Email</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">bo@example.com</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Phone</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">5045550100</td></tr>\n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Source</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">cold-builder</td></tr>\n      \n      \n      \n      \n      \n      <tr><td style=\"padding:6px 18px 6px 0;color:#B8B2A5;font-size:12px;letter-spacing:.18em;text-transform:uppercase;vertical-align:top;white-space:nowrap\">Consultation</td><td style=\"padding:6px 0;color:#F8F4EA;font-size:15px\">Not specified.</td></tr>\n    </table>\n    <div style=\"margin-top:18px\">\n  <div style=\"color:#D4AF37;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px\">The Aurora Collection</div>\n  <ul style=\"list-style:none;margin:0;padding:0\"><li style=\"padding:4px 0;color:#F8F4EA;font-size:14px\"><span>LED Wall Expansion</span> <span style=\"color:#9C8A6A\">— qty 5 × $500 = $2,500</span></li></ul>\n</div>\n    <div style=\"margin-top:24px;padding-top:20px;border-top:1px solid #D4AF3733;color:#FF7A7A;font-size:13px\">Server recompute failed: qty_exceeds_max</div>\n    \n    \n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #15 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/15\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>\n    </div>\n    \n    <div style=\"margin-top:28px;padding-top:20px;border-top:1px solid #D4AF3733;color:#B8B2A5;font-size:12px\">\n      Submission #15 · 2026-12-20 01:02:03<br>\n      <a href=\"https://smile-nola.com/admin/package-builder/15\" style=\"color:#D4AF37\">View in admin →</a>\n    </div>\n  </div>\n</body></html>",
+   "replyTo": "bo@example.com"
+  }
+ ],
+ "csv": "﻿First Name,Last Name,Email,Phone,Project Name,Project ID,Event Date,Event Type,Venue,Notes,Partner 1,Partner 2,Event Setting,POC Relationship,Source,Status,Preferred Contact,Guest Count,Event Start,Event End,Planner,Budget Range,Collections Interested,Collection Detail,Referral,Admin Notes,External UUID,Captured At,Inquiry ID\r\nThibault,Kopp,t@example.com,(504) 555-0100,Event · Thibault Kopp · TBD #1,1,,,,,,,,,contact,new,,,,,,,,,,,,2026-05-10 12:34:56,1\r\nChristiana,White,t@example.com,(504) 555-0100,Wedding · Christiana & Sam O'Neil & <Co> · 2027-01-31 #42,42,2027-01-31,wedding,\" Marigny \"\"Opera\"\" House \",,Christiana,Sam O'Neil & <Co>,Outdoor — Covered,One of the couple,booth-expo,new,Text,,,,,,\"aurora, smile\",,,\"line one\nline, two\",11111111-2222-4333-8444-555555555555,2026-05-10 12:34:56,42\r\n,,,+44 20 7946 0958,Corporate gala · Alex & Bo Diddley · 2026-11-07 #847,847,2026-11-07,corporate gala,,\"  Hello <b>there</b> & \"\"friends\"\"  \",Alex,Bo Diddley,,Planner,collection-visionary,new,Phone,0,4:30 PM,0100,Dana,\"$5,000 — $15,000\",\"smile, visionary\",\"[visionary] zeta_first: b; alphaCase: x,y; n: 3; t: true | [smile] selected_package: mirror-me; guest_flow: Lounge | [other-thing] some_key: v\",Instagram,,11111111-2222-4333-8444-555555555555,2026-05-10 12:34:56,847\r\nAl,,t@example.com,555-0100,Éclair party · al smith · TBD #9,9,,éclair party,Barn,,al smith,,,Family,contact,new,email,,4:30,9 p.m.,,\"$25,000+\",resonance,,,,11111111-2222-4333-8444-555555555555,2026-05-10 12:34:56,9\r\n",
+ "worksheets": [
+  {
+   "stage": "lead",
+   "webLead": true,
+   "jobTypeId": "01krg155awka5xetd537zmkt8r",
+   "workflowId": "01k9qwfn3tvfmmg14x2fzn7073",
+   "leadSourceId": "01krfs7her54z193s57m1g9xfy",
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07ma5",
+   "brandId": "01hwgjjz6nyy2tmnjk1mg9c583",
+   "eventDate": null,
+   "guestCount": null,
+   "inquiryDate": "2026-05-10",
+   "leadMaxBudget": null,
+   "leadNotes": "",
+   "customFields": [
+    {
+     "fieldId": "01krfs7pr838y4xvfntgrgev7y",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7py74rwe3rwpxpwyky1d",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q486ghk0mpyh7qqbm97",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q826dj8a255pwv1hbj0",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7qe9am22nd1n3v79nc00",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Other Event"
+    }
+   ],
+   "externalMappings": [],
+   "contacts": [
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76m"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Thibault",
+      "lastName": "Kopp",
+      "email": "t@example.com",
+      "cellPhone": {
+       "e164": "+15045550100"
+      },
+      "contactPreference": null
+     }
+    }
+   ],
+   "events": []
+  },
+  {
+   "stage": "lead",
+   "webLead": true,
+   "jobTypeId": "01krg0yx94kc0ht3a4e9k0t48f",
+   "workflowId": "01hwgjk42bn0223xt5vthrhhja",
+   "leadSourceId": "01krfs7jhn598n7se6dct06bkr",
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07ma5",
+   "brandId": "01hwgjjz6nyy2tmnjk1mg9c583",
+   "eventDate": "2027-01-31",
+   "guestCount": null,
+   "inquiryDate": "2026-05-10",
+   "leadMaxBudget": null,
+   "leadNotes": "POC relationship: One of the couple\n\nPreferred contact: Text",
+   "customFields": [
+    {
+     "fieldId": "01krfs7pr838y4xvfntgrgev7y",
+     "value": "true"
+    },
+    {
+     "fieldId": "01krfs7py74rwe3rwpxpwyky1d",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q486ghk0mpyh7qqbm97",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q826dj8a255pwv1hbj0",
+     "value": "true"
+    },
+    {
+     "fieldId": "01krfs7qe9am22nd1n3v79nc00",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    },
+    {
+     "fieldId": "01krfs7qqqds6y8eyrtgbetz21",
+     "value": "Outdoor — Covered"
+    },
+    {
+     "fieldId": "01krfs7r17bv8s8dxsp720xqqv",
+     "value": "https://smilenola.com/build?invite=abc"
+    }
+   ],
+   "externalMappings": [
+    {
+     "id": "11111111-2222-4333-8444-555555555555",
+     "url": "https://smilenola.com/admin/inquiries/42"
+    }
+   ],
+   "contacts": [
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76m",
+      "01hwgjk3cfexx2cn9wxsewv76k",
+      "01hwgjk41mrab1mqt877t6gqgw"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Christiana",
+      "lastName": "White",
+      "email": "t@example.com",
+      "cellPhone": {
+       "e164": "+15045550100"
+      },
+      "contactPreference": "cell-phone",
+      "externalMappings": [
+       {
+        "id": "11111111-2222-4333-8444-555555555555-poc",
+        "url": "https://smilenola.com/admin/inquiries/42"
+       }
+      ]
+     }
+    },
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk41mrab1mqt877t6gqgx"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Sam",
+      "lastName": "O'Neil & <Co>",
+      "email": "no-email+11111111-2222-4333-8444-555555555555-partner-b@noemail.smilenola.com"
+     }
+    },
+    {
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76p"
+     ],
+     "contact": {
+      "kind": "location",
+      "name": "Marigny \"Opera\" House",
+      "address": {
+       "streetAddress": "725 St Ferdinand St",
+       "city": "New Orleans",
+       "state": "LA",
+       "postalCode": "70117",
+       "country": "US"
+      }
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "Main Event",
+     "typeId": "01hwgjk3cgzv69rwb78xk9mvka",
+     "startDate": "2027-01-31",
+     "startTime": null,
+     "endTime": null
+    }
+   ]
+  },
+  {
+   "stage": "lead",
+   "webLead": true,
+   "jobTypeId": "01krfyfvhyqrc5kchrtmxzvmq8",
+   "workflowId": "01k9nx517xnvygry0z8t2egedb",
+   "leadSourceId": "01krfs7hv34m8akk2p3nfkg6ch",
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07ma5",
+   "brandId": "01hwgjjz6nyy2tmnjk1mg9c583",
+   "eventDate": "2026-11-07",
+   "guestCount": 0,
+   "inquiryDate": "2026-05-10",
+   "leadMaxBudget": 15000,
+   "leadNotes": "Hello <b>there</b> & \"friends\"\n\nReferral: Instagram\n\nPlanner: Dana\n\nPOC relationship: Planner\n\nPreferred contact: Phone\n\nEvent time: 4:30 PM – 0100\n\nVisionary:\n  zeta first: b\n  alpha Case: x, y\n  n: 3\n  t: true\n\nSmile:\n  guest flow: Lounge\n\nother thing:\n  some key: v",
+   "customFields": [
+    {
+     "fieldId": "01krfs7pr838y4xvfntgrgev7y",
+     "value": "true"
+    },
+    {
+     "fieldId": "01krfs7py74rwe3rwpxpwyky1d",
+     "value": "true"
+    },
+    {
+     "fieldId": "01krfs7q486ghk0mpyh7qqbm97",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q826dj8a255pwv1hbj0",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7qe9am22nd1n3v79nc00",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Corporate Event"
+    },
+    {
+     "fieldId": "01krfs7qjm4jvvdmqkm4kpm7cp",
+     "value": "Mirror Me Experience"
+    }
+   ],
+   "externalMappings": [
+    {
+     "id": "11111111-2222-4333-8444-555555555555",
+     "url": "https://smilenola.com/admin/inquiries/847"
+    }
+   ],
+   "contacts": [
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76m",
+      "01hwgjk41j9cds7jn9spd6n1k8"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": null,
+      "lastName": null,
+      "email": "no-email+11111111-2222-4333-8444-555555555555@noemail.smilenola.com",
+      "cellPhone": {
+       "e164": "+442079460958"
+      },
+      "contactPreference": "cell-phone",
+      "externalMappings": [
+       {
+        "id": "11111111-2222-4333-8444-555555555555-poc",
+        "url": "https://smilenola.com/admin/inquiries/847"
+       }
+      ]
+     }
+    },
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk41mrab1mqt877t6gqgw"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Alex",
+      "lastName": null,
+      "email": "no-email+11111111-2222-4333-8444-555555555555-partner-a@noemail.smilenola.com"
+     }
+    },
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk41mrab1mqt877t6gqgx"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Bo",
+      "lastName": "Diddley",
+      "email": "no-email+11111111-2222-4333-8444-555555555555-partner-b@noemail.smilenola.com"
+     }
+    }
+   ],
+   "events": [
+    {
+     "name": "Main Event",
+     "typeId": "01hwgjk3cgzv69rwb78xk9mvka",
+     "startDate": "2026-11-07",
+     "startTime": "16:30",
+     "endTime": "01:00"
+    }
+   ]
+  },
+  {
+   "stage": "lead",
+   "webLead": true,
+   "jobTypeId": "01krg155awka5xetd537zmkt8r",
+   "workflowId": "01k9qwfn3tvfmmg14x2fzn7073",
+   "leadSourceId": "01krfs7her54z193s57m1g9xfy",
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07ma5",
+   "brandId": "01hwgjjz6nyy2tmnjk1mg9c583",
+   "eventDate": null,
+   "guestCount": null,
+   "inquiryDate": "2026-05-10",
+   "leadMaxBudget": 25000,
+   "leadNotes": "POC relationship: Family\n\nPreferred contact: email\n\nEvent time: 4:30 – 9 p.m.",
+   "customFields": [
+    {
+     "fieldId": "01krfs7pr838y4xvfntgrgev7y",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7py74rwe3rwpxpwyky1d",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q486ghk0mpyh7qqbm97",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7q826dj8a255pwv1hbj0",
+     "value": "false"
+    },
+    {
+     "fieldId": "01krfs7qe9am22nd1n3v79nc00",
+     "value": "true"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Other Event"
+    },
+    {
+     "fieldId": "01krfs7r17bv8s8dxsp720xqqv",
+     "value": "https://smilenola.com/build?invite=abc"
+    }
+   ],
+   "externalMappings": [
+    {
+     "id": "11111111-2222-4333-8444-555555555555",
+     "url": "https://smilenola.com/admin/inquiries/9"
+    }
+   ],
+   "contacts": [
+    {
+     "client": true,
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76m",
+      "01hwgjk41pywc3mq0fhep28vy2",
+      "01hwgjk41mrab1mqt877t6gqgw"
+     ],
+     "contact": {
+      "kind": "person",
+      "firstName": "Al",
+      "lastName": null,
+      "email": "t@example.com",
+      "cellPhone": null,
+      "contactPreference": "email",
+      "externalMappings": [
+       {
+        "id": "11111111-2222-4333-8444-555555555555-poc",
+        "url": "https://smilenola.com/admin/inquiries/9"
+       }
+      ]
+     }
+    },
+    {
+     "jobRoles": [
+      "01hwgjk3cfexx2cn9wxsewv76p"
+     ],
+     "contact": {
+      "kind": "location",
+      "name": "Barn"
+     }
+    }
+   ],
+   "events": []
+  }
+ ],
+ "jobUpdates": [
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/5"
+    }
+   ]
+  },
+  {
+   "eventDate": "2027-01-31",
+   "guestCount": 120,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/6"
+    },
+    {
+     "fieldId": "01krfs7qvhhq9fj9hfk9ajbhk0",
+     "value": "In-Person"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    }
+   ]
+  },
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/7"
+    }
+   ]
+  },
+  {
+   "eventDate": "2027-01-31",
+   "guestCount": 120,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/8"
+    },
+    {
+     "fieldId": "01krfs7qvhhq9fj9hfk9ajbhk0",
+     "value": "Video"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    }
+   ]
+  },
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/9"
+    }
+   ]
+  },
+  {
+   "eventDate": "2027-01-31",
+   "guestCount": 120,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/10"
+    },
+    {
+     "fieldId": "01krfs7qvhhq9fj9hfk9ajbhk0",
+     "value": "None"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    }
+   ]
+  },
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/11"
+    }
+   ]
+  },
+  {
+   "eventDate": "2027-01-31",
+   "guestCount": 120,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/12"
+    },
+    {
+     "fieldId": "01krfs7qvhhq9fj9hfk9ajbhk0",
+     "value": "In-Person"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    }
+   ]
+  },
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/13"
+    }
+   ]
+  },
+  {
+   "eventDate": "2027-01-31",
+   "guestCount": 120,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/14"
+    },
+    {
+     "fieldId": "01krfs7qvhhq9fj9hfk9ajbhk0",
+     "value": "Video"
+    },
+    {
+     "fieldId": "01krg1br3e6c6q3whqz0gvy3sn",
+     "value": "Wedding"
+    }
+   ]
+  },
+  {
+   "eventDate": null,
+   "guestCount": null,
+   "leadStatusId": "01hwgjjz6q7anm6rdqs4x07maa",
+   "customFields": [
+    {
+     "fieldId": "01ks1qnagkyagcmfxcxmm50prw",
+     "value": "https://smilenola.com/admin/builder-submissions/15"
+    }
+   ]
+  }
+ ],
+ "orders": [
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": [
+    {
+     "name": "The Memory Booth",
+     "descriptionHtml": "<p>Refined 3-hour photo experience with custom overlay design, on-site attendant, guest sharing via text/email/QR/gallery, digital gallery.</p>",
+     "pricePerUnit": 69500,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "The Mirror Me Experience",
+     "descriptionHtml": "<p>Premium 3-hour interactive mirror booth with branded prints, polished guest flow, custom overlay design, guest sharing, attendant support.</p>",
+     "pricePerUnit": 89500,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "The Mirror Me Experience, All Night",
+     "descriptionHtml": "<p>Mirror Me for the full event — ideal when you want the booth active throughout.</p>",
+     "pricePerUnit": 119500,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Additional Service Time",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Audio Guest Book — Cherish the Beep",
+     "pricePerUnit": 27500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Scrapbook Service + Album",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Hedge Wall Backdrop",
+     "pricePerUnit": 30000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Bayou Fairy Tale Backdrop",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Basic Black or White Backdrop",
+     "pricePerUnit": 20000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom Props / Signs — Pack of 5",
+     "pricePerUnit": 10000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Red Carpet & Stanchions",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Photo Booth Area Uplighting",
+     "pricePerUnit": 17500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom 8×8 Vinyl Backdrop",
+     "pricePerUnit": 30000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom 8×8 Tension-Fabric Backdrop",
+     "pricePerUnit": 45000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Visionary Highlight Film",
+     "descriptionHtml": "<p>Cinematic highlight film with founder-led capture, gimbal-stabilized movement, and color-graded delivery — without stepping into full luxury multi-videographer territory.</p>",
+     "pricePerUnit": 150000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Visionary Signature Film",
+     "descriptionHtml": "<p>Stronger cinematic coverage for events that need more angles, reactions, and a more complete emotional story.</p>",
+     "pricePerUnit": 250000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Rehearsal Dinner Coverage",
+     "pricePerUnit": 50000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Travel Fee — quoted separately",
+     "pricePerUnit": 0,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Event Logo & Brand Design",
+     "descriptionHtml": "<p>Custom event logo, monogram, or visual mark for weddings, celebrations, private events, and branded experiences.</p>",
+     "pricePerUnit": 50000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Event Website & RSVP",
+     "descriptionHtml": "<p>Polished event website + RSVP experience.</p>",
+     "pricePerUnit": 150000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Premium Event Website & Guest Experience",
+     "descriptionHtml": "<p>More complete digital guest experience with expanded design, guest information collection, and stronger event branding integration.</p>",
+     "pricePerUnit": 250000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Additional website page / section",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom Integration Setup",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom domain setup",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Digital invitation design",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Printed invitation design file",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Menu design",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Program design",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Seating chart design",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Welcome sign design",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Bar / signature drink sign design",
+     "pricePerUnit": 12500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Rush launch",
+     "pricePerUnit": 50000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Post-event gallery page",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Additional design revision round",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "LED Video Wall Experience",
+     "pricePerUnit": 300000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "LED Wall Expansion",
+     "pricePerUnit": 50000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Full LED Wall Experience",
+     "pricePerUnit": 500000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "ApeLabs Wireless Uplighting",
+     "pricePerUnit": 5000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "ApeLabs Pin Spot Lighting",
+     "pricePerUnit": 7500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "ApeLabs Neon Pix",
+     "pricePerUnit": 5000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Interactive Monogram Projection (starting price — final TBD)",
+     "pricePerUnit": 50000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Dance Floor Lighting Package",
+     "pricePerUnit": 75000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Hazers",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Lasers (starting price — final TBD)",
+     "pricePerUnit": 75000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Moving Heads",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Moving Heads Package — 4 Fixtures",
+     "pricePerUnit": 50000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Moving Heads Package — 8 Fixtures",
+     "pricePerUnit": 90000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Staging — 4×8 Section",
+     "pricePerUnit": 12500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Stage Steps",
+     "pricePerUnit": 7500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Stage Skirting",
+     "pricePerUnit": 200,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Custom Visual Loop",
+     "pricePerUnit": 50000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Slideshow Build",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Logo Loop / Branded Motion Background",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Extra Operator Hour",
+     "pricePerUnit": 12500,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Additional Load-In / Early Setup",
+     "pricePerUnit": 25000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Outdoor / Covered Setup Complexity — quoted separately",
+     "pricePerUnit": 0,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Power Distribution Support — quoted separately",
+     "pricePerUnit": 0,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "PA Package",
+     "descriptionHtml": "<p>Clean, reliable amplification for ceremonies, toasts, and smaller events that need to be heard without staging a show.</p>",
+     "pricePerUnit": 60000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Concert Package (starting price — final TBD)",
+     "descriptionHtml": "<p>A full concert-grade build — line array, monitors, engineering — for events that should sound like a production, not a reception. Final configuration shaped during the planning conversation.</p>",
+     "pricePerUnit": 200000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Ceremony Speaker À La Carte",
+     "pricePerUnit": 35000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Optional wireless microphone",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    }
+   ]
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": [
+    {
+     "name": "The Mirror Me Experience",
+     "descriptionHtml": "<p>Premium 3-hour interactive mirror booth with branded prints, polished guest flow, custom overlay design, guest sharing, attendant support.</p>",
+     "pricePerUnit": 89500,
+     "units": 1,
+     "taxable": true,
+     "selectability": "required",
+     "selected": true
+    },
+    {
+     "name": "Additional Service Time",
+     "pricePerUnit": 15000,
+     "units": 2,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    },
+    {
+     "name": "Audio Guest Book — Cherish the Beep",
+     "pricePerUnit": 27500,
+     "units": 1,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    }
+   ]
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": [
+    {
+     "name": "Ceremony Speaker À La Carte",
+     "pricePerUnit": 35000,
+     "units": 1,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    }
+   ]
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": []
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": [
+    {
+     "name": "Audio Guest Book — Cherish the Beep",
+     "pricePerUnit": 27500,
+     "units": 0,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    }
+   ]
+  },
+  {
+   "name": null,
+   "recipientId": "R",
+   "dueDate": "2027-01-03",
+   "lineItems": [
+    {
+     "name": "LED Wall Expansion",
+     "pricePerUnit": 50000,
+     "units": 5,
+     "taxable": true,
+     "selectability": "optional",
+     "selected": true
+    }
+   ]
+  }
+ ],
+ "times": [
+  [
+   "4:30",
+   null
+  ],
+  [
+   "04:30",
+   "04:30"
+  ],
+  [
+   "16:30",
+   "16:30"
+  ],
+  [
+   "1630",
+   "16:30"
+  ],
+  [
+   "9",
+   null
+  ],
+  [
+   "9 PM",
+   "21:00"
+  ],
+  [
+   "9pm",
+   "21:00"
+  ],
+  [
+   "12 AM",
+   "00:00"
+  ],
+  [
+   "12:15 p.m.",
+   "12:15"
+  ],
+  [
+   "0:05",
+   "00:05"
+  ],
+  [
+   "12:00",
+   "12:00"
+  ],
+  [
+   "25:00",
+   null
+  ],
+  [
+   "10:61",
+   null
+  ],
+  [
+   "13 pm",
+   null
+  ],
+  [
+   "noon",
+   null
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "4:30p",
+   "16:30"
+  ],
+  [
+   "11:00",
+   null
+  ]
+ ],
+ "phones": [
+  [
+   "(504) 555-0100",
+   "+15045550100"
+  ],
+  [
+   "1-504-555-0100",
+   "+15045550100"
+  ],
+  [
+   "+44 20 7946 0958",
+   "+442079460958"
+  ],
+  [
+   "+123",
+   null
+  ],
+  [
+   "555-0100",
+   null
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "225045550100",
+   null
+  ]
+ ],
+ "budgets": [
+  [
+   "Under $1,000",
+   100000
+  ],
+  [
+   "$1k - $5k",
+   500000
+  ],
+  [
+   "$25,000+",
+   2500000
+  ],
+  [
+   "ask me",
+   null
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "$2.5k",
+   250000
+  ]
+ ],
+ "occasions": [
+  [
+   "Rehearsal dinner",
+   "Engagement / Rehearsal"
+  ],
+  [
+   "Bat Mitzvah",
+   "Bar / Bat Mitzvah"
+  ],
+  [
+   "bar bat",
+   "Bar / Bat Mitzvah"
+  ],
+  [
+   "holiday",
+   "Holiday Party"
+  ],
+  [
+   "x",
+   "Other Event"
+  ],
+  [
+   "Milestone birthday",
+   "Milestone Celebration"
+  ]
+ ],
+ "videos": [
+  [
+   "https://youtu.be/abc?x=1",
+   {
+    "provider": "youtube",
+    "embedId": "abc",
+    "embedUrl": "https://www.youtube.com/embed/abc",
+    "watchUrl": "https://www.youtube.com/watch?v=abc"
+   }
+  ],
+  [
+   "https://www.youtube.com/watch?v=dQw",
+   {
+    "provider": "youtube",
+    "embedId": "dQw",
+    "embedUrl": "https://www.youtube.com/embed/dQw",
+    "watchUrl": "https://www.youtube.com/watch?v=dQw"
+   }
+  ],
+  [
+   "https://youtube.com/shorts/a_b-c",
+   {
+    "provider": "youtube",
+    "embedId": "a_b-c",
+    "embedUrl": "https://www.youtube.com/embed/a_b-c",
+    "watchUrl": "https://www.youtube.com/watch?v=a_b-c"
+   }
+  ],
+  [
+   "https://m.youtube.com/watch",
+   null
+  ],
+  [
+   "https://vimeo.com/123/abc",
+   {
+    "provider": "vimeo",
+    "embedId": "123",
+    "embedUrl": "https://player.vimeo.com/video/123",
+    "watchUrl": "https://vimeo.com/123"
+   }
+  ],
+  [
+   "https://player.vimeo.com/video/99",
+   {
+    "provider": "vimeo",
+    "embedId": "99",
+    "embedUrl": "https://player.vimeo.com/video/99",
+    "watchUrl": "https://vimeo.com/99"
+   }
+  ],
+  [
+   "https://vimeo.com/showcase/5/video/77",
+   {
+    "provider": "vimeo",
+    "embedId": "77",
+    "embedUrl": "https://player.vimeo.com/video/77",
+    "watchUrl": "https://vimeo.com/77"
+   }
+  ],
+  [
+   "https://vimeo.com/channels",
+   null
+  ],
+  [
+   "https://x.pic-time.com/gal/featuredvideo/12?videoview=Q&transparentbg=true",
+   {
+    "provider": "pictime",
+    "embedId": "12",
+    "embedUrl": "https://x.pic-time.com/gal/featuredvideo/12?videoview=Q&transparentbg=true",
+    "watchUrl": "https://x.pic-time.com/gal"
+   }
+  ],
+  [
+   "https://x.pic-time.com/gal",
+   null
+  ],
+  [
+   "nope",
+   null
+  ],
+  [
+   "https://example.com/1",
+   null
+  ]
+ ],
+ "token": [
+  "sn_example",
+  "5954067ee83a391a30036c05b46a401da27b9bd918dfd0ec32be64c6d0240585"
+ ],
+ "cookie": "eyJleHAiOjE3OTc5ODQwMDAsInYiOjF9.xULdil6WNbF2xCizdfqKWFKOYKKxDH6UXDa5pZfaQBk",
+ "bannerHash": "1wzujq"
+}

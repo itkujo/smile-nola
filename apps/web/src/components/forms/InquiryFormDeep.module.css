@@ -1,0 +1,367 @@
+.deep-form {
+  max-width: 920px;
+  margin: 0 auto;
+}
+.head {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.head .eyebrow {
+  color: var(--sn-gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.head h2 {
+  font-weight: 400;
+  font-size: clamp(34px, 4.4vw, 56px);
+  color: var(--sn-gold);
+  line-height: 1.05;
+  margin: 0;
+}
+.head .intro {
+  margin: 18px auto 0;
+  color: var(--sn-champagne);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 56ch;
+}
+
+.block {
+  border: none;
+  margin: 0 0 48px;
+  padding: 32px 0 0;
+  border-top: 1px solid var(--sn-gold-12);
+}
+.block:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.section-label {
+  color: var(--sn-gold);
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0 0 24px;
+}
+.block-help {
+  color: var(--sn-muted-stone);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 0 0 22px;
+  max-width: 60ch;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 18px;
+}
+.grid .span-2 {
+  grid-column: 1 / -1;
+}
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .grid .span-2 {
+    grid-column: auto;
+  }
+}
+
+:where(.deep-form) select,
+:where(.deep-form) textarea {
+  background: transparent;
+  color: var(--sn-ivory);
+  appearance: none;
+}
+:where(.deep-form) select {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' stroke='%23D4AF37' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 4px center;
+  background-size: 12px 8px;
+  padding-right: 24px;
+}
+:where(.deep-form) select option {
+  background-color: var(--sn-soft-black);
+  color: var(--sn-ivory);
+}
+:where(.deep-form) textarea {
+  resize: vertical;
+}
+
+/* ============ CHIP MULTI-SELECT ============ */
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 32px;
+}
+.chip-check {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+}
+.chip-check input[type='checkbox'] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.chip-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid var(--sn-gold-24);
+  background-color: var(--sn-black);
+  transition: all 200ms ease;
+}
+.chip-check:hover .chip-body {
+  border-color: var(--sn-gold);
+}
+.chip-check input:focus-visible + .chip-body {
+  outline: 2px solid var(--sn-gold);
+  outline-offset: 3px;
+}
+.chip-check input:checked + .chip-body {
+  border-color: var(--sn-gold);
+  background-color: var(--sn-soft-black);
+  box-shadow: 0 0 18px var(--sn-amber-20);
+}
+.chip-check input:checked + .chip-body .chip-title {
+  color: var(--sn-gold);
+}
+.chip-title {
+  font-size: 1.35rem;
+  color: var(--sn-ivory);
+  line-height: 1.1;
+  transition: color 200ms ease;
+}
+.chip-tag {
+  font-size: 0.68rem;
+  color: var(--sn-muted-stone);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Collection-specific blocks revealed when the chip is checked */
+.collection-block {
+  padding: 28px 24px;
+  margin-bottom: 18px;
+  background: var(--sn-soft-black);
+  border: 1px solid var(--sn-gold-24);
+  border-left: 2px solid var(--sn-gold);
+  animation: block-in 360ms var(--ease-cinematic);
+}
+.collection-block h3 {
+  font-weight: 400;
+  font-size: 1.15rem;
+  color: var(--sn-gold);
+  margin: 0 0 22px;
+}
+.collection-block-sub {
+  color: var(--sn-muted-stone);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-left: 4px;
+}
+/* Shown when no chip is checked yet — keeps the section from looking
+   empty if the user opens "Want to share more?" before picking services. */
+.collection-block-empty {
+  color: var(--sn-muted-stone);
+  font-size: 0.85rem;
+  font-style: italic;
+  margin: 0;
+  padding: 14px 0;
+  text-align: center;
+}
+.collection-block-empty[hidden] {
+  display: none;
+}
+@keyframes block-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============ Optional disclosure ============ */
+.more-details {
+  margin: 0 0 48px;
+  border-top: 1px solid var(--sn-gold-12);
+  padding-top: 32px;
+}
+/* Hide the default UA triangle so we can style our own */
+.more-details > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 22px 24px;
+  background: var(--sn-soft-black);
+  border: 1px solid var(--sn-gold-24);
+  border-left: 2px solid var(--sn-gold);
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease;
+  position: relative;
+}
+.more-details > summary::-webkit-details-marker {
+  display: none;
+}
+.more-details > summary::before {
+  content: '+';
+  position: absolute;
+  right: 22px;
+  top: 22px;
+  color: var(--sn-gold);
+  font-size: 1.4rem;
+  line-height: 1;
+  font-family: var(--font-body);
+  transition: transform 220ms ease;
+}
+.more-details[open] > summary::before {
+  content: '\2212'; /* minus */
+  transform: rotate(0deg);
+}
+.more-details > summary:hover {
+  border-color: var(--sn-gold);
+  background: var(--sn-black);
+}
+.more-details > summary:focus-visible {
+  outline: 2px solid var(--sn-gold);
+  outline-offset: 3px;
+}
+.more-summary-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.more-summary-title {
+  color: var(--sn-ivory);
+  font-size: 1.1rem;
+}
+/* The 'Optional' pill is loud on purpose. The whole point of this
+   disclosure is that users feel safe skipping it. */
+.more-summary-pill {
+  color: var(--sn-gold);
+  background: var(--sn-amber-20);
+  border: 1px solid var(--sn-gold);
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.more-summary-sub {
+  display: block;
+  color: var(--sn-muted-stone);
+  font-size: 0.85rem;
+  margin-top: 8px;
+  line-height: 1.55;
+}
+.more-details-inner {
+  padding-top: 32px;
+  animation: details-in 320ms var(--ease-cinematic);
+}
+@keyframes details-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Inside the disclosure each fieldset already has its own top border;
+   suppress the first one to avoid a double rule against the summary. */
+.more-details-inner .block:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* ============ ACTIONS ============ */
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+.trust {
+  color: var(--sn-muted-stone);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.error-region {
+  margin: 22px 0 0;
+  color: var(--sn-amber);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.sn-honeypot {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ============ Venue autocomplete dropdown ============ */
+/* The combobox listbox renders absolutely-positioned below the input,
+   attached to the .sn-field-wrap that wraps the venue input. */
+.venue-ac {
+  position: relative;
+}
+.venue-ac__listbox {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 8px 0 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--sn-color-surface, #fff);
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+  max-height: 320px;
+  overflow-y: auto;
+  z-index: 50;
+  color: var(--sn-color-text, #1a1a1a);
+}
+.venue-ac__opt {
+  padding: 10px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.venue-ac__opt:hover,
+.venue-ac__opt.is-active {
+  background: rgba(0, 0, 0, 0.06);
+}
+.venue-ac__opt-main {
+  font-weight: 500;
+  line-height: 1.3;
+}
+.venue-ac__opt-sec {
+  font-size: 0.85em;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.3;
+}

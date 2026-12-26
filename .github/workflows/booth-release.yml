@@ -1,7 +1,7 @@
 # ============================================================================
 # Booth image release workflow
 #
-# Builds + publishes the multi-arch booth image (the apps/site image) to GitHub
+# Builds + publishes the multi-arch booth image (site and API together) to GitHub
 # Container Registry (ghcr.io/itkujo/smile-nola/booth).
 #
 # TRIGGERS
@@ -11,10 +11,8 @@
 #   • manual workflow_dispatch                          → publish :edge for
 #                                                         debugging
 #
-# Build context is apps/site/ (the booth is the site image started with
-# SMILE_NOLA_MODE=booth; there is no separate booth app). The Dockerfile pins
-# Alpine 3.22 for better-sqlite3 (fcntl64 on newer musl) — see
-# apps/site/Dockerfile for full notes.
+# It is the `booth` target of the root Dockerfile: the same code as the
+# production site, in one container. There is no separate booth app.
 #
 # IMAGE NAME RATIONALE
 #   We publish as ghcr.io/itkujo/smile-nola/booth (slash-delimited under the
@@ -36,7 +34,10 @@ on:
     branches: [main]
     tags: ["v*"]
     paths:
-      - "apps/site/**"
+      - "apps/api/**"
+      - "apps/web/**"
+      - "Dockerfile"
+      - "scripts/booth-entrypoint.sh"
       - ".github/workflows/booth-release.yml"
   schedule:
     # Weekly rebuild on a fresh base image (Mondays 08:00 UTC, a quiet hour).
@@ -94,15 +95,13 @@ jobs:
       - name: Build and push (multi-arch)
         uses: docker/build-push-action@v6
         with:
-          # Build context = apps/site/ (the booth is the site image run in booth mode).
-          context: ./apps/site
-          file: ./apps/site/Dockerfile
+          context: .
+          target: booth
+          build-args: SOURCE_COMMIT=${{ github.sha }}
           platforms: linux/amd64,linux/arm64
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-          # GHA cache keeps subsequent builds fast (better-sqlite3 native
-          # compile is the slow part; caching keeps it ~30s after first run).
           cache-from: type=gha
           cache-to: type=gha,mode=max
 

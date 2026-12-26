@@ -34,83 +34,90 @@
 #                                            submissions, invites)
 #   • /data/uploads/portfolio/<id>.jpg     — admin-uploaded portfolio thumbnails
 #
-# One service: the Astro site (marketing pages, package builder, admin and
-# the /api/v1 API). The expo booth is NOT deployed from here. It is this same
-# image run on a laptop in booth mode (docker-compose.booth.yml), which
-# pushes captured leads to this service with a write:sync API token made at
-# /admin/tokens. See docs/BOOTH_SETUP.md.
+# TWO SERVICES, built from the root Dockerfile:
+#   site   The pages (TanStack Start). The only one the public can reach; it
+#          passes /api/* and /uploads/* on to the API. Keep its name: Coolify
+#          ties the domain to it.
+#   api    The Go API. Owns the database, email, VSCO and uploads.
+#
+# The expo booth is NOT deployed from here. It is both programs in one image,
+# run on a laptop (docker-compose.booth.yml), which pushes captured leads to
+# this site with a write:sync API token made at /admin/tokens.
+# See docs/BOOTH_SETUP.md.
 # =============================================================================
 
 services:
   site:
     build:
-      context: ./apps/site
-      dockerfile: Dockerfile
+      context: .
+      target: web
     image: smile-nola/site:latest
     restart: unless-stopped
-
     environment:
-      # ---- Astro / Node server -----------------------------------------------
-      NODE_ENV: production
-      HOST: "0.0.0.0"
-      PORT: "3000"
+      API_URL: http://api:8080
+    depends_on:
+      api:
+        condition: service_healthy
+    expose:
+      # Coolify reads this and wires Traefik to route the configured Domain
+      # to it. No host port is published.
+      - "3000"
+    healthcheck:
+      # Answered by the API through the site, so it covers both.
+      test:
+        - "CMD"
+        - "node"
+        - "-e"
+        - "fetch('http://127.0.0.1:3000/api/v1/public/brand').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 25s
 
-      # ---- Persistent data location ------------------------------------------
-      # SQLite DB + uploaded thumbnails both live under this directory inside
-      # the container, backed by the named volume mounted below.
-      SMILE_NOLA_DB_DIR: "/data"
-
-      # ---- Public origin override (OPTIONAL) ---------------------------------
-      # Used by endpoints that ship shareable absolute URLs back to admins
-      # (e.g. the "Copy package builder link" button). The helper in
-      # /api/package-builder/invite.ts checks X-Forwarded-Proto +
-      # X-Forwarded-Host first (Traefik sets both), so this is a safety net
-      # if the proxy config ever drops those headers.
-      SITE_PUBLIC_URL: ${SITE_PUBLIC_URL:-}
+  api:
+    build:
+      context: .
+      target: api
+    image: smile-nola/api:latest
+    restart: unless-stopped
+    environment:
+      # Marks the admin cookie Secure (https only).
+      APP_ENV: production
 
       # ---- Admin auth (REQUIRED) ---------------------------------------------
       ADMIN_PASSWORD: ${ADMIN_PASSWORD}
       ADMIN_SESSION_SECRET: ${ADMIN_SESSION_SECRET}
 
-      # ---- Inquiry / submission email notifications (OPTIONAL) ---------------
-      # If RESEND_API_KEY is blank the app falls back to console logging and
-      # still persists the submission. SMTP_* are legacy and no longer read.
+      # ---- Public origin (OPTIONAL) ------------------------------------------
+      # For links back to the site, in builder invites and VSCO. Invites use
+      # the address the visitor came by when this is blank.
+      SITE_PUBLIC_URL: ${SITE_PUBLIC_URL:-}
+
+      # ---- Email notifications (OPTIONAL) ------------------------------------
+      # Without RESEND_API_KEY submissions are saved but nobody is emailed.
       NOTIFY_EMAIL: ${NOTIFY_EMAIL:-}
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       RESEND_FROM: ${RESEND_FROM:-}
 
+      # ---- Venue lookup (OPTIONAL) -------------------------------------------
+      GOOGLE_PLACES_API_KEY: ${GOOGLE_PLACES_API_KEY:-}
+
+      # ---- VSCO Workspace (OPTIONAL) -----------------------------------------
+      # Nothing is sent to VSCO unless VSCO_ENABLED is 1.
+      VSCO_ENABLED: ${VSCO_ENABLED:-}
+      VSCO_API_KEY: ${VSCO_API_KEY:-}
+      VSCO_API_BASE: ${VSCO_API_BASE:-}
     volumes:
-      # Docker-managed NAMED volume — survives container rebuilds + redeploys.
-      #
-      # We deliberately do NOT use a bind mount (`./data:/data`) here. With a
-      # bind mount, the host directory's ownership (root:root) overlays the
-      # image's /data (which we chown'd to app:app in the Dockerfile). The
-      # unprivileged `app` user inside the container then can't write to it,
-      # better-sqlite3 fails with "unable to open database file", and the
-      # healthcheck flatlines. Named volumes don't have this problem because
-      # Docker auto-populates them from the image's existing /data on first
-      # mount, with ownership intact.
+      # A NAMED volume, not a bind mount (`./data:/data`): a host directory
+      # owned by root would hide the image's /data, and the unprivileged user
+      # inside could not write to it.
       - smile_nola_data:/data
-
-    expose:
-      # Coolify reads this and wires Traefik to route the configured Domain
-      # → this internal port. We do NOT publish a host port — Coolify's
-      # reverse proxy is the only public entrypoint.
-      - "3000"
-
     healthcheck:
-      # Node 22 has native fetch — no extra deps needed for the probe.
-      # A 2xx response from the homepage means the SSR pipeline + DB
-      # bootstrap both succeeded.
-      test:
-        - "CMD"
-        - "node"
-        - "-e"
-        - "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
       interval: 30s
       timeout: 5s
       retries: 3
-      start_period: 25s
+      start_period: 10s
 
 volumes:
   smile_nola_data:

@@ -1,8 +1,8 @@
 # =============================================================================
 # Smile NOLA — booth laptop / Pi compose file
 #
-# Runs the site image in BOOTH MODE: the same Astro app as smile-nola.com,
-# started with SMILE_NOLA_MODE=booth. The iPad opens /booth on the venue
+# Runs the same site and API as smile-nola.com, both in one container, in
+# BOOTH MODE (SMILE_NOLA_MODE=booth). The iPad opens /booth on the venue
 # Wi-Fi; captured rows live in ./data/leads.db on this machine and a sync
 # loop pushes them to the prod site (POST <BOOTH_PROD_API_URL>/api/v1/sync/
 # inquiries, authenticated with a write:sync API token) whenever it is online.
@@ -13,7 +13,7 @@
 #                               Use this on the Pi.
 #   2. Local dev build:         BOOTH_IMAGE=local docker compose -f \
 #                               docker-compose.booth.yml up -d --build
-#                               Builds from apps/site/ source.
+#                               Builds from this checkout.
 #
 # SETUP (once)
 #   cp apps/site/.env.booth.example apps/site/.env.booth   # then fill it in
@@ -37,13 +37,13 @@ services:
   booth:
     # Default: pull the published multi-arch booth image from ghcr.io.
     # Override:
-    #   BOOTH_IMAGE=local            -> build from apps/site/ source
+    #   BOOTH_IMAGE=local            -> build from this checkout
     #   BOOTH_IMAGE=ghcr.io/...:tag  -> pin a specific tag (e.g. v0.1.0, edge)
     image: ${BOOTH_IMAGE:-ghcr.io/itkujo/smile-nola/booth:latest}
     # Used when BOOTH_IMAGE=local (or `up --build`).
     build:
-      context: ./apps/site
-      dockerfile: Dockerfile
+      context: .
+      target: booth
     container_name: smile-nola-booth
     restart: unless-stopped
 
@@ -90,9 +90,8 @@ services:
       - ./data:/data
 
     healthcheck:
-      # Hits a cheap public API operation. A 200 means the server is up and
-      # the API router loaded, which is also what starts the booth sync loop
-      # (Astro has no server-start hook, so the loop begins on first request).
+      # Hits a cheap public API operation. A 200 means both the site and
+      # the API behind it are up.
       test:
         - "CMD"
         - "node"

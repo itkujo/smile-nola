@@ -1,0 +1,57 @@
+.nf {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--sn-black);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: clamp(120px, 18vh, 200px) clamp(28px, 6vw, 96px);
+  text-align: center;
+}
+.nf-inner {
+  position: relative;
+  z-index: 10;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.eyebrow {
+  color: var(--sn-gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  margin: 0;
+}
+:where(.nf) h1 {
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 72px);
+  line-height: 1.05;
+  color: var(--sn-gold);
+  margin: 0;
+  max-width: 18ch;
+  text-shadow: 0 0 36px var(--sn-amber-20);
+}
+h1 .script {
+  font-family: var(--font-italic-serif);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--sn-champagne);
+  text-transform: none;
+  font-size: 1.15em;
+}
+.body {
+  color: var(--sn-champagne);
+  font-size: clamp(0.96rem, 1.2vw, 1.08rem);
+  line-height: 1.7;
+  margin: 0;
+  max-width: 52ch;
+}
+.links {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+}

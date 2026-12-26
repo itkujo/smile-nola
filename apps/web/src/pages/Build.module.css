@@ -1,0 +1,47 @@
+.build-shell {
+  position: relative;
+  min-height: 100vh;
+  padding: clamp(28px, 4vw, 56px) 0 clamp(64px, 8vw, 128px);
+  background-color: var(--sn-black);
+}
+.build-shell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 40% at 20% 10%, var(--sn-amber-20), transparent 70%),
+    radial-gradient(50% 40% at 90% 85%, var(--sn-gold-12), transparent 70%);
+}
+
+/* Minimal in-page header. Static (not fixed) so it doesn't fight the
+   sticky right-rail or the mobile bottom bar inside the Builder island.
+   Sits inside the shell so the page background and radial wash extend
+   above it. */
+.build-topbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  padding: 0 clamp(20px, 4vw, 56px) clamp(24px, 4vw, 40px);
+}
+@media (min-width: 1024px) {
+  .build-topbar {
+    justify-content: flex-start;
+  }
+}
+.build-topbar__brand {
+  display: inline-flex;
+  line-height: 0;
+  opacity: 0.92;
+  transition:
+    opacity 200ms ease,
+    filter 200ms ease;
+}
+.build-topbar__brand:hover,
+.build-topbar__brand:focus-visible {
+  opacity: 1;
+  filter: drop-shadow(0 0 18px var(--sn-amber-40));
+  outline: none;
+}

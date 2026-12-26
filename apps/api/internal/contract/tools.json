@@ -1,0 +1,233 @@
+[
+ {
+  "name": "booth_inquiries_list",
+  "title": "Booth inquiries",
+  "description": "Booth-expo captures that are not deleted, newest first.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25
+    },
+    "cursor": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "annotations": {
+   "title": "Booth inquiries",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "booth_sync_status",
+  "title": "Booth sync status",
+  "description": "Mode, how many booth rows are waiting for prod, and the outcome of the last drain.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Booth sync status",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "builder_submissions_list",
+  "title": "List package builder submissions",
+  "description": "Newest first.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "List package builder submissions",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "builder_submission_get",
+  "title": "Read a package builder submission",
+  "description": "The submission, its linked inquiry (if any), its VSCO push history and the linked inquiry's VSCO Job and Order ids.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer",
+     "exclusiveMinimum": 0
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Read a package builder submission",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "inquiries_list",
+  "title": "List inquiries",
+  "description": "Newest first. `status` filters: new, contacted or closed match exactly; open is new plus contacted; all (default) is every row.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "type": "string",
+     "enum": [
+      "new",
+      "contacted",
+      "closed",
+      "open",
+      "all"
+     ]
+    }
+   }
+  },
+  "annotations": {
+   "title": "List inquiries",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "inquiries_get",
+  "title": "Read an inquiry",
+  "description": "Read an inquiry",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer",
+     "exclusiveMinimum": 0
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Read an inquiry",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "inquiries_update",
+  "title": "Change an inquiry's status or notes",
+  "description": "Change an inquiry's status or notes",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "integer",
+     "exclusiveMinimum": 0
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "new",
+      "contacted",
+      "closed"
+     ]
+    },
+    "notes": {
+     "type": "string",
+     "maxLength": 8000
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Change an inquiry's status or notes",
+   "readOnlyHint": false
+  }
+ },
+ {
+  "name": "me_get",
+  "title": "Who am I",
+  "description": "How this request is signed in (the admin session, or a token) and the scopes it holds.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Who am I",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "portfolio_list",
+  "title": "List portfolio items",
+  "description": "Featured first, then display order. `collection` limits to one collection.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "collection": {
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List portfolio items",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "public_brand_get",
+  "title": "The brand",
+  "description": "The site's name and tagline. No token needed.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "The brand",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "settings_banner_get",
+  "title": "Read the site banner",
+  "description": "Read the site banner",
+  "inputSchema": {
+   "type": "object",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Read the site banner",
+   "readOnlyHint": true
+  }
+ },
+ {
+  "name": "testimonials_list",
+  "title": "List testimonials",
+  "description": "Featured first, then display order. `featured=true` limits to featured ones.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "featured": {
+     "type": "string",
+     "enum": [
+      "true",
+      "false"
+     ]
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 200
+    }
+   }
+  },
+  "annotations": {
+   "title": "List testimonials",
+   "readOnlyHint": true
+  }
+ }
+]

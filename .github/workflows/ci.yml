@@ -13,7 +13,53 @@ permissions:
   contents: read
 
 jobs:
-  ci:
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: apps/api/go.mod
+          cache-dependency-path: apps/api/go.sum
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test -race ./...
+      - run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npm run format
+      # The build writes the route types the next two need.
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm audit --audit-level=high
+
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target api .
+      - run: docker build --target web .
+      - run: docker build --target booth .
+
+  # The Astro site that apps/api and apps/web replace. Goes with apps/site.
+  site:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,17 +86,4 @@ jobs:
 
       - name: Audit (apps/site)
         working-directory: apps/site
-        run: pnpm audit --audit-level=high
-
-      # intake is being deleted in DAN-331
-      - name: Audit (apps/intake)
-        working-directory: apps/intake
-        continue-on-error: true
-        run: pnpm audit --audit-level=high
-
-      # apps/knot-responder is not on main yet; the guard makes the step
-      # active (and hard-failing) as soon as its lockfile exists.
-      - name: Audit (apps/knot-responder)
-        if: ${{ hashFiles('apps/knot-responder/pnpm-lock.yaml') != '' }}
-        working-directory: apps/knot-responder
         run: pnpm audit --audit-level=high
