@@ -18,7 +18,7 @@ ARG TARGETOS TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH \
     go build -trimpath -ldflags="-s -w" -o /out/api ./cmd/server
 
-FROM --platform=$BUILDPLATFORM node:24-alpine AS web-build
+FROM --platform=$BUILDPLATFORM node:26-alpine AS web-build
 WORKDIR /src/apps/web
 COPY apps/web/package.json apps/web/package-lock.json ./
 RUN npm ci
@@ -41,7 +41,7 @@ EXPOSE 8080
 CMD ["api"]
 
 # -----------------------------------------------------------------------------
-FROM node:24-alpine AS web
+FROM node:26-alpine AS web
 WORKDIR /app
 ARG SOURCE_COMMIT=dev
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 SOURCE_COMMIT=$SOURCE_COMMIT
@@ -52,7 +52,7 @@ EXPOSE 3000
 CMD ["node", ".output/server/index.mjs"]
 
 # -----------------------------------------------------------------------------
-FROM node:24-alpine AS booth
+FROM node:26-alpine AS booth
 WORKDIR /app
 RUN apk add --no-cache ca-certificates tzdata tini \
  && addgroup -S -g 101 app && adduser -S -u 100 -G app app \
