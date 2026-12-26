@@ -305,8 +305,7 @@
 .pf-modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(5, 5, 5, 0.85);
-  backdrop-filter: blur(8px);
+  background: rgba(5, 5, 5, 0.94);
   border: 0;
   padding: 0;
   cursor: pointer;

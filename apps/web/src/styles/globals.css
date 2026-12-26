@@ -574,6 +574,13 @@
     top: 1rem;
   }
 
+  /* While a video plays over the page, nothing behind it animates. */
+  body[data-video-open] :not([aria-modal='true'], [aria-modal='true'] *),
+  body[data-video-open] :not([aria-modal='true'], [aria-modal='true'] *)::before,
+  body[data-video-open] :not([aria-modal='true'], [aria-modal='true'] *)::after {
+    animation-play-state: paused !important;
+  }
+
   /* Respect reduced motion globally */
   @media (prefers-reduced-motion: reduce) {
     *,

@@ -19,9 +19,12 @@ export function VideoPlayer({ item, onClose }: Props) {
     }
     closeButton.current?.focus()
     document.body.style.overflow = 'hidden'
+    // Pauses the page's animations, which would compete with the video.
+    document.body.dataset.videoOpen = ''
     document.addEventListener('keydown', onKey)
     return () => {
       document.body.style.overflow = ''
+      delete document.body.dataset.videoOpen
       document.removeEventListener('keydown', onKey)
       cameFrom?.focus()
     }
