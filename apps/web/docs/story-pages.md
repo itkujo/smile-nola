@@ -22,7 +22,9 @@ story page.
 - The gold names and headings, the gold button, and the black closing section.
 - The order: names, venue and film; the day; the stills; the quote; the
   invitation to enquire.
-- The length: two or three short paragraphs, one quote, four to six stills.
+- The length: one to three short paragraphs, one quote, four to six stills.
+  One paragraph about the day is enough; one about who the couple are is
+  optional.
 - Gear and crew get one line at most (`credit`), or nothing.
 - The words are true. We never write a detail or a quote the couple did not
   give us.
@@ -99,6 +101,25 @@ handledSummary: 'film and lighting',
 ```
 
 List only what we did, without describing it beyond what we know.
+
+## Optional: the date
+
+`date` is the season and year, and shows under the venue. Leave it out, and
+nothing shows.
+
+```ts
+date: 'Fall 2026',
+```
+
+## Optional: a cover for a film
+
+Before a film plays, the page shows the cover YouTube has for it. To show a
+still of the couple instead, save one at 1600 × 900 and add it to the film. The
+video on YouTube does not change.
+
+```ts
+{ label: 'Trailer', youtubeId: '…', cover: `${IMAGES}/cover.webp` },
+```
 
 ## Filling in the missing words
 

@@ -6,12 +6,16 @@ export const gracieGrey: Story = {
   slug: 'gracie-grey-wedding',
   names: ['Gracie', 'Grey'],
   venue: 'Lod Cook Alumni Center, LSU, Baton Rouge',
+  date: { toCome: 'the season and year' },
   films: [
-    { label: 'Trailer', youtubeId: 'QUHZ_OdtD08' },
+    {
+      label: 'Trailer',
+      youtubeId: 'QUHZ_OdtD08',
+      cover: `${IMAGES}/cover.webp`,
+    },
     { label: 'Highlight film', youtubeId: 'r8sGrFpmn3s' },
   ],
   paragraphs: [
-    { toCome: 'who Gracie and Grey are, and what they wanted the day to be' },
     // Draft, for the owner to edit.
     'This was a big event for Smile NOLA, and one team covered all of it: the film, the audio during the wedding itself, the uplighting, the photo booth and the LED wall. Radiant Rentals helped us with the uplighting.',
   ],
@@ -49,6 +53,10 @@ export const gracieGrey: Story = {
     {
       src: `${IMAGES}/first-dance.webp`,
       alt: 'The couple dancing in front of the band, in violet and aqua light',
+    },
+    {
+      src: `${IMAGES}/uplighting.webp`,
+      alt: 'The couple dancing in the reception room, its walls lit violet and aqua',
     },
     {
       src: `${IMAGES}/cake.webp`,

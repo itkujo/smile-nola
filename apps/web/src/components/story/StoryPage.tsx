@@ -15,17 +15,35 @@ function Words({ children }: { children: Copy }) {
 /** One player, with a button per film. */
 function Films({ films, couple }: { films: Array<Film>; couple: string }) {
   const [film, setFilm] = useState(films[0])
+  const [played, setPlayed] = useState(false)
+  const title = `${couple}: ${film.label.toLowerCase()}`
   return (
     <div className={s.films}>
-      <iframe
-        // A new player per film, so switching stays out of the page's history.
-        key={film.youtubeId}
-        className={s.film}
-        src={`https://www.youtube.com/embed/${film.youtubeId}`}
-        title={`${couple}: ${film.label.toLowerCase()}`}
-        allow="fullscreen; picture-in-picture"
-        allowFullScreen
-      />
+      {film.cover && !played ? (
+        <button
+          type="button"
+          className={`${s.film} ${s.cover}`}
+          aria-label={`Play ${title}`}
+          onClick={() => setPlayed(true)}
+        >
+          <img src={film.cover} alt="" width="1600" height="900" />
+          <span className={s.play} aria-hidden="true" />
+        </button>
+      ) : (
+        <iframe
+          // A new player per film, so switching stays out of the page's history.
+          key={film.youtubeId}
+          // The cover that had the focus is gone.
+          ref={(player) => {
+            if (played) player?.focus()
+          }}
+          className={s.film}
+          src={`https://www.youtube.com/embed/${film.youtubeId}${played ? '?autoplay=1' : ''}`}
+          title={title}
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowFullScreen
+        />
+      )}
       {films.length > 1 && (
         <div className={s.switch} role="group" aria-label="Choose a film">
           {films.map((f) => (
@@ -33,7 +51,11 @@ function Films({ films, couple }: { films: Array<Film>; couple: string }) {
               key={f.youtubeId}
               type="button"
               aria-pressed={f === film}
-              onClick={() => setFilm(f)}
+              onClick={() => {
+                if (f === film) return
+                setFilm(f)
+                setPlayed(false)
+              }}
             >
               {f.label}
             </button>
@@ -87,6 +109,11 @@ export function StoryPage({ story }: { story: Story }) {
             <p className={s.venue}>
               <Words>{story.venue}</Words>
             </p>
+            {story.date && (
+              <p className={s.venue}>
+                <Words>{story.date}</Words>
+              </p>
+            )}
           </div>
           <Films films={story.films} couple={couple} />
         </section>

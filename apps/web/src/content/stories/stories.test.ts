@@ -16,34 +16,38 @@ function contrast(a: string, b: string) {
   return (light + 0.05) / (dark + 0.05)
 }
 
-describe.each([gracieGrey, kalliThibault])('$slug', ({ knobs, stills }) => {
-  it('has readable colours', () => {
-    const { ground, accent, paper, ink, paperAccent } = knobs.palette
-    const GOLD = '#d4af37'
-    const CHAMPAGNE = '#f6e7c8'
-    for (const [text, background] of [
-      [accent, ground],
-      [GOLD, ground],
-      [CHAMPAGNE, ground],
-      [ink, paper],
-      [paperAccent, paper],
-    ])
-      expect(
-        contrast(text, background),
-        `${text} on ${background}`,
-      ).toBeGreaterThan(4.5)
-  })
+describe.each([gracieGrey, kalliThibault])(
+  '$slug',
+  ({ films, knobs, stills }) => {
+    it('has readable colours', () => {
+      const { ground, accent, paper, ink, paperAccent } = knobs.palette
+      const GOLD = '#d4af37'
+      const CHAMPAGNE = '#f6e7c8'
+      for (const [text, background] of [
+        [accent, ground],
+        [GOLD, ground],
+        [CHAMPAGNE, ground],
+        [ink, paper],
+        [paperAccent, paper],
+      ])
+        expect(
+          contrast(text, background),
+          `${text} on ${background}`,
+        ).toBeGreaterThan(4.5)
+    })
 
-  it('has four to six stills, and their files', () => {
-    const { hero } = knobs
-    const images = stills.map((still) => still.src)
-    expect(images.length).toBeGreaterThanOrEqual(4)
-    expect(images.length).toBeLessThanOrEqual(6)
-    if (hero.style === 'backdrop') images.push(hero.image)
-    for (const image of images)
-      expect(existsSync(`public${image}`), image).toBe(true)
-  })
-})
+    it('has four to six stills, and their files', () => {
+      const { hero } = knobs
+      const images = stills.map((still) => still.src)
+      expect(images.length).toBeGreaterThanOrEqual(4)
+      expect(images.length).toBeLessThanOrEqual(6)
+      if (hero.style === 'backdrop') images.push(hero.image)
+      for (const { cover } of films) if (cover) images.push(cover)
+      for (const image of images)
+        expect(existsSync(`public${image}`), image).toBe(true)
+    })
+  },
+)
 
 describe('storySeo', () => {
   const title = (venue: typeof kalliThibault.venue) =>

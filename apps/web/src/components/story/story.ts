@@ -32,6 +32,8 @@ export interface Film {
   /** What its button says. */
   label: string
   youtubeId: string
+  /** A 16:9 still to show before it plays, instead of YouTube's own cover. */
+  cover?: string
 }
 
 /** One thing Smile NOLA did at the wedding, in a few words. */
@@ -48,9 +50,11 @@ export interface Story {
   names: [string, string]
   /** Goes into the page, its title and its description. */
   venue: Copy
+  /** Season and year, for example 'Fall 2026'. */
+  date?: Copy
   /** The first one shows when the page opens. */
   films: Array<Film>
-  /** Two or three short ones. */
+  /** One to three short ones. One about the day is enough. */
   paragraphs: Array<Copy>
   /** For a wedding where we did more than the film: the strip of services. */
   handled?: Array<Service>

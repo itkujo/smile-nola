@@ -97,6 +97,46 @@ img.backdrop {
   background: var(--sn-black);
   border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
 }
+.cover {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+.cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.play {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(12px, 4%, 36px);
+  translate: -50%;
+  display: grid;
+  place-items: center;
+  width: clamp(52px, 7vw, 80px);
+  aspect-ratio: 1;
+  border: 1px solid var(--sn-gold);
+  border-radius: 50%;
+  background: rgb(5 5 5 / 0.72);
+}
+.play::before {
+  content: '';
+  width: 32%;
+  aspect-ratio: 0.87;
+  margin-left: 8%;
+  background: var(--sn-gold);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.cover:hover .play {
+  background: var(--sn-black);
+}
+.cover:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
 .switch {
   display: flex;
   justify-content: center;

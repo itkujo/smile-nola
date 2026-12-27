@@ -6,16 +6,14 @@ export const kalliThibault: Story = {
   slug: 'kalli-thibault-wedding-film',
   names: ['Kalli', 'Thibault'],
   venue: 'The Misi, New Orleans',
+  date: { toCome: 'the season and year' },
   films: [
     { label: 'Teaser', youtubeId: 'z-8B0oFtp0Y' },
     { label: 'Highlight film', youtubeId: 'MYbNF3stOrU' },
   ],
   paragraphs: [
-    {
-      toCome: 'who Kalli and Thibault are, and what they wanted the day to be',
-    },
     // Draft, for the owner to edit.
-    'We filmed the entire day, and we spent all of it with Kalli. The groomsmen had a camera of their own: we gave them an action camera, and they recorded the fun moments throughout the day.',
+    'We filmed the entire day, and we spent all of it with Kalli. The groomsmen had a camera of their own: we gave them an action camera, and they recorded the fun moments throughout the day. Watch for their footage in the highlight film.',
   ],
   quote: {
     words: {
