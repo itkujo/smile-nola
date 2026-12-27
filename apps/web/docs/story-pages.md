@@ -84,8 +84,8 @@ This is content, not a fifth knob. Use it only when Smile NOLA did more than
 the film; leave both parts out otherwise, and nothing shows.
 
 - `handled`: a short list under the words, a few words for each service. If
-  another company helped, add it as `helper` with its name and website, and the
-  page links to it.
+  we did it with another company, add it as `helper` with its name and website.
+  The page says "in partnership with" and links to it.
 - `handledSummary`: the same services in one phrase, for the browser title and
   the description search engines show. Start it with "film".
 

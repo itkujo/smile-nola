@@ -17,7 +17,7 @@ export const gracieGrey: Story = {
     { label: 'Highlight film', youtubeId: 'r8sGrFpmn3s' },
   ],
   paragraphs: [
-    'This was a big event for Smile NOLA, and one team covered all of it: the film, the audio during the wedding itself, the uplighting, the photo booth and the LED wall. Radiant Rentals helped us with the uplighting.',
+    'This was a big event for Smile NOLA, and one team covered all of it: the film, the audio during the wedding itself, the uplighting, the photo booth and the LED wall.',
   ],
   handled: [
     { what: 'Film' },
