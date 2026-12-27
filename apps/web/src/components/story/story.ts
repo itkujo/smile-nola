@@ -1,0 +1,65 @@
+import { seo } from '@/lib/seo'
+
+/** Words for the page, or a note of what the owner still has to supply. */
+export type Copy = string | { toCome: string }
+
+/** The colours of a page. See docs/story-pages.md before changing one. */
+export interface Palette {
+  /** Dark background behind the film, the stills and the quote. */
+  ground: string
+  /** Small details on `ground`: the ampersand, lines, the ornament. */
+  accent: string
+  /** Background of the band that holds the words. */
+  paper: string
+  /** Text on `paper`. */
+  ink: string
+  /** Small details on `paper`. */
+  paperAccent: string
+}
+
+/** Everything that may make one story page look different from another. */
+export interface Knobs {
+  palette: Palette
+  /** `glow`: names over soft light. `backdrop`: names over a still. */
+  hero: { style: 'glow' } | { style: 'backdrop'; image: string }
+  /** `lively`: closer, a mosaic. `unhurried`: more air, larger stills. */
+  pace: 'lively' | 'unhurried'
+  /** The small drawing between the sections. */
+  ornament: 'bow' | 'candles' | 'diamond'
+}
+
+export interface Film {
+  /** What its button says. */
+  label: string
+  youtubeId: string
+}
+
+export interface Story {
+  /** Address of the page: /work/<slug>. */
+  slug: string
+  /** The two names, in the order they are shown. */
+  names: [string, string]
+  /** Goes into the page, its title and its description. */
+  venue: Copy
+  /** The first one shows when the page opens. */
+  films: Array<Film>
+  /** Two or three short ones. */
+  paragraphs: Array<Copy>
+  quote: { words: Copy; from: Copy }
+  /** Four to six, all 3:2. */
+  stills: Array<{ src: string; alt: string }>
+  /** Gear or crew, one line at most. */
+  credit?: string
+  knobs: Knobs
+}
+
+/** Title, description and share tags. They name the venue once it is known. */
+export function storySeo({ slug, names, venue }: Story) {
+  const couple = names.join(' & ')
+  const at = typeof venue === 'string' ? ` at ${venue}` : ''
+  return seo(
+    `/work/${slug}`,
+    `${couple} wedding film${at} · Smile NOLA`,
+    `The wedding film of ${couple}${at}, by Smile NOLA.`,
+  )
+}
