@@ -1,0 +1,54 @@
+import type { Story } from '@/components/story/story'
+
+const IMAGES = '/images/work/kalli-thibault'
+
+export const kalliThibault: Story = {
+  slug: 'kalli-thibault-wedding-film',
+  names: ['Kalli', 'Thibault'],
+  venue: 'The Misi, New Orleans',
+  date: 'Fall 2026',
+  films: [
+    { label: 'Teaser', youtubeId: 'z-8B0oFtp0Y' },
+    { label: 'Highlight film', youtubeId: 'MYbNF3stOrU' },
+  ],
+  paragraphs: [
+    'We filmed the entire day, and we spent all of it with Kalli. The groomsmen had a camera of their own: we gave them an action camera, and they recorded the fun moments throughout the day. Watch for their footage in the highlight film.',
+  ],
+  // For now. The owner will replace it with a longer one.
+  quote: { words: 'Amazing, thank you so much Daniel!', from: 'Thibault' },
+  stills: [
+    {
+      src: `${IMAGES}/bar.webp`,
+      alt: 'The couple at a marble bar by candlelight, the bride seated on it with a glass of champagne',
+    },
+    {
+      src: `${IMAGES}/veil.webp`,
+      alt: 'The bride smiling under her lace-edged veil against a blue sky',
+    },
+    {
+      src: `${IMAGES}/parade.webp`,
+      alt: 'The couple parading down the street behind a dancer, the bride holding a white parasol',
+    },
+    {
+      src: `${IMAGES}/lift.webp`,
+      alt: 'The bride lifted into the air on the dance floor, arms raised',
+    },
+    {
+      src: `${IMAGES}/night.webp`,
+      alt: 'The couple kissing on a terrace at night, city lights behind them',
+    },
+  ],
+  // Candlelight and black tie: burgundy, dusty mauve, candle gold.
+  knobs: {
+    palette: {
+      ground: '#17080d',
+      accent: '#d99aa8',
+      paper: '#3a111f',
+      ink: '#f6e4dc',
+      paperAccent: '#e8b98a',
+    },
+    hero: { style: 'backdrop', image: `${IMAGES}/aisle.webp` },
+    pace: 'unhurried',
+    ornament: 'candles',
+  },
+}
