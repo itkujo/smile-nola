@@ -143,6 +143,15 @@ double quotes: `"It's our favorite part."`
 **Do not publish a page that still shows a dashed box.** Search the file for
 `toCome`; there should be none left.
 
+## Changing a quote
+
+The quote is under `quote` in the wedding's file: `words`, then `from`. Keep the
+couple's own words.
+
+Kalli & Thibault's quote is there for now, until a longer one arrives. To
+replace it, change `quote` in `src/content/stories/kalli-thibault.ts` and delete
+the note above it.
+
 ## Adding a story page
 
 1. **Ask the couple.** Get their yes to a public page with their names, film

@@ -6,7 +6,7 @@ export const gracieGrey: Story = {
   slug: 'gracie-grey-wedding',
   names: ['Gracie', 'Grey'],
   venue: 'Lod Cook Alumni Center, LSU, Baton Rouge',
-  date: { toCome: 'the season and year' },
+  date: 'Spring 2026',
   films: [
     {
       label: 'Trailer',
@@ -34,8 +34,9 @@ export const gracieGrey: Story = {
   ],
   handledSummary: 'film, sound, lighting, photo booth and LED wall',
   quote: {
-    words: { toCome: 'a sentence or two from Gracie or Grey about the film' },
-    from: { toCome: 'who said it' },
+    words:
+      'Great team that actually cares!! I loved working with them on my wedding day. I recommend Smile Nola to all my friends and family.',
+    from: 'Gracie',
   },
   stills: [
     {
