@@ -32,7 +32,7 @@ import { Route as ShowcaseSplatRouteImport } from './routes/showcase.$'
 import { Route as UploadsSplatRouteImport } from './routes/uploads.$'
 import { Route as SiteCollectionsIndexRouteImport } from './routes/_site/collections/index'
 import { Route as SiteCollectionsSlugRouteImport } from './routes/_site/collections/$slug'
-import { Route as SiteWorkGracieGreyWeddingFilmRouteImport } from './routes/_site/work/gracie-grey-wedding-film'
+import { Route as SiteWorkGracieGreyWeddingRouteImport } from './routes/_site/work/gracie-grey-wedding'
 import { Route as SiteWorkKalliThibaultWeddingFilmRouteImport } from './routes/_site/work/kalli-thibault-wedding-film'
 import { Route as SiteWorkLindseyDanielWeddingSiteRouteImport } from './routes/_site/work/lindsey-daniel-wedding-site'
 import { Route as AdminInquiriesIndexRouteImport } from './routes/admin/inquiries.index'
@@ -154,10 +154,10 @@ const SiteCollectionsSlugRoute = SiteCollectionsSlugRouteImport.update({
   path: '/collections/$slug',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteWorkGracieGreyWeddingFilmRoute =
-  SiteWorkGracieGreyWeddingFilmRouteImport.update({
-    id: '/work/gracie-grey-wedding-film',
-    path: '/work/gracie-grey-wedding-film',
+const SiteWorkGracieGreyWeddingRoute =
+  SiteWorkGracieGreyWeddingRouteImport.update({
+    id: '/work/gracie-grey-wedding',
+    path: '/work/gracie-grey-wedding',
     getParentRoute: () => SiteRoute,
   } as any)
 const SiteWorkKalliThibaultWeddingFilmRoute =
@@ -216,7 +216,7 @@ export interface FileRoutesByFullPath {
   '/uploads/$': typeof UploadsSplatRoute
   '/admin/': typeof AdminIndexRoute
   '/collections/$slug': typeof SiteCollectionsSlugRoute
-  '/work/gracie-grey-wedding-film': typeof SiteWorkGracieGreyWeddingFilmRoute
+  '/work/gracie-grey-wedding': typeof SiteWorkGracieGreyWeddingRoute
   '/work/kalli-thibault-wedding-film': typeof SiteWorkKalliThibaultWeddingFilmRoute
   '/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
@@ -246,7 +246,7 @@ export interface FileRoutesByTo {
   '/': typeof SiteIndexRoute
   '/admin': typeof AdminIndexRoute
   '/collections/$slug': typeof SiteCollectionsSlugRoute
-  '/work/gracie-grey-wedding-film': typeof SiteWorkGracieGreyWeddingFilmRoute
+  '/work/gracie-grey-wedding': typeof SiteWorkGracieGreyWeddingRoute
   '/work/kalli-thibault-wedding-film': typeof SiteWorkKalliThibaultWeddingFilmRoute
   '/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
@@ -279,7 +279,7 @@ export interface FileRoutesById {
   '/_site/': typeof SiteIndexRoute
   '/admin/': typeof AdminIndexRoute
   '/_site/collections/$slug': typeof SiteCollectionsSlugRoute
-  '/_site/work/gracie-grey-wedding-film': typeof SiteWorkGracieGreyWeddingFilmRoute
+  '/_site/work/gracie-grey-wedding': typeof SiteWorkGracieGreyWeddingRoute
   '/_site/work/kalli-thibault-wedding-film': typeof SiteWorkKalliThibaultWeddingFilmRoute
   '/_site/work/lindsey-daniel-wedding-site': typeof SiteWorkLindseyDanielWeddingSiteRoute
   '/admin/inquiries/$id': typeof AdminInquiriesIdRoute
@@ -312,7 +312,7 @@ export interface FileRouteTypes {
     | '/uploads/$'
     | '/admin/'
     | '/collections/$slug'
-    | '/work/gracie-grey-wedding-film'
+    | '/work/gracie-grey-wedding'
     | '/work/kalli-thibault-wedding-film'
     | '/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
@@ -342,7 +342,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/collections/$slug'
-    | '/work/gracie-grey-wedding-film'
+    | '/work/gracie-grey-wedding'
     | '/work/kalli-thibault-wedding-film'
     | '/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
@@ -374,7 +374,7 @@ export interface FileRouteTypes {
     | '/_site/'
     | '/admin/'
     | '/_site/collections/$slug'
-    | '/_site/work/gracie-grey-wedding-film'
+    | '/_site/work/gracie-grey-wedding'
     | '/_site/work/kalli-thibault-wedding-film'
     | '/_site/work/lindsey-daniel-wedding-site'
     | '/admin/inquiries/$id'
@@ -558,11 +558,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteCollectionsSlugRouteImport
       parentRoute: typeof SiteRoute
     }
-    '/_site/work/gracie-grey-wedding-film': {
-      id: '/_site/work/gracie-grey-wedding-film'
-      path: '/work/gracie-grey-wedding-film'
-      fullPath: '/work/gracie-grey-wedding-film'
-      preLoaderRoute: typeof SiteWorkGracieGreyWeddingFilmRouteImport
+    '/_site/work/gracie-grey-wedding': {
+      id: '/_site/work/gracie-grey-wedding'
+      path: '/work/gracie-grey-wedding'
+      fullPath: '/work/gracie-grey-wedding'
+      preLoaderRoute: typeof SiteWorkGracieGreyWeddingRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/work/kalli-thibault-wedding-film': {
@@ -619,7 +619,7 @@ interface SiteRouteChildren {
   SitePortfolioRoute: typeof SitePortfolioRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SiteCollectionsSlugRoute: typeof SiteCollectionsSlugRoute
-  SiteWorkGracieGreyWeddingFilmRoute: typeof SiteWorkGracieGreyWeddingFilmRoute
+  SiteWorkGracieGreyWeddingRoute: typeof SiteWorkGracieGreyWeddingRoute
   SiteWorkKalliThibaultWeddingFilmRoute: typeof SiteWorkKalliThibaultWeddingFilmRoute
   SiteWorkLindseyDanielWeddingSiteRoute: typeof SiteWorkLindseyDanielWeddingSiteRoute
   SiteCollectionsIndexRoute: typeof SiteCollectionsIndexRoute
@@ -634,7 +634,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SitePortfolioRoute: SitePortfolioRoute,
   SiteIndexRoute: SiteIndexRoute,
   SiteCollectionsSlugRoute: SiteCollectionsSlugRoute,
-  SiteWorkGracieGreyWeddingFilmRoute: SiteWorkGracieGreyWeddingFilmRoute,
+  SiteWorkGracieGreyWeddingRoute: SiteWorkGracieGreyWeddingRoute,
   SiteWorkKalliThibaultWeddingFilmRoute: SiteWorkKalliThibaultWeddingFilmRoute,
   SiteWorkLindseyDanielWeddingSiteRoute: SiteWorkLindseyDanielWeddingSiteRoute,
   SiteCollectionsIndexRoute: SiteCollectionsIndexRoute,

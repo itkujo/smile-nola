@@ -46,15 +46,21 @@ describe.each([gracieGrey, kalliThibault])('$slug', ({ knobs, stills }) => {
 })
 
 describe('storySeo', () => {
-  const title = (venue: typeof gracieGrey.venue) =>
-    storySeo({ ...gracieGrey, venue }).meta[0].title
+  const title = (venue: typeof kalliThibault.venue) =>
+    storySeo({ ...kalliThibault, venue }).meta[0].title
 
   it('names the venue once it is known', () => {
     expect(title({ toCome: 'the venue' })).toBe(
-      'Gracie & Grey wedding film · Smile NOLA',
+      'Kalli & Thibault wedding film · Smile NOLA',
     )
     expect(title('The Venue')).toBe(
-      'Gracie & Grey wedding film at The Venue · Smile NOLA',
+      'Kalli & Thibault wedding film at The Venue · Smile NOLA',
+    )
+  })
+
+  it('names everything we did when it was more than the film', () => {
+    expect(storySeo(gracieGrey).meta[0].title).toMatch(
+      /^Gracie & Grey wedding film, sound, lighting, photo booth and LED wall at /,
     )
   })
 })

@@ -103,6 +103,26 @@ export function StoryPage({ story }: { story: Story }) {
               </p>
             ))}
           </div>
+          {story.handled && (
+            <div className={`${s.handled} reveal`}>
+              <h3>What we handled</h3>
+              <ul>
+                {story.handled.map(({ what, helper }) => (
+                  <li key={what}>
+                    {what}
+                    {helper && (
+                      <small>
+                        with help from{' '}
+                        <a href={helper.url} target="_blank" rel="noopener">
+                          {helper.name}
+                        </a>
+                      </small>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
 
         <section className={s.stills} aria-label="Stills from the film">

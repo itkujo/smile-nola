@@ -34,6 +34,13 @@ export interface Film {
   youtubeId: string
 }
 
+/** One thing Smile NOLA did at the wedding, in a few words. */
+export interface Service {
+  what: string
+  /** A company that helped with it. */
+  helper?: { name: string; url: string }
+}
+
 export interface Story {
   /** Address of the page: /work/<slug>. */
   slug: string
@@ -45,6 +52,10 @@ export interface Story {
   films: Array<Film>
   /** Two or three short ones. */
   paragraphs: Array<Copy>
+  /** For a wedding where we did more than the film: the strip of services. */
+  handled?: Array<Service>
+  /** The same services for the title and description, starting with "film". */
+  handledSummary?: string
   quote: { words: Copy; from: Copy }
   /** Four to six, all 3:2. */
   stills: Array<{ src: string; alt: string }>
@@ -54,12 +65,14 @@ export interface Story {
 }
 
 /** Title, description and share tags. They name the venue once it is known. */
-export function storySeo({ slug, names, venue }: Story) {
+export function storySeo({ slug, names, venue, handledSummary }: Story) {
   const couple = names.join(' & ')
   const at = typeof venue === 'string' ? ` at ${venue}` : ''
   return seo(
     `/work/${slug}`,
-    `${couple} wedding film${at} · Smile NOLA`,
-    `The wedding film of ${couple}${at}, by Smile NOLA.`,
+    `${couple} wedding ${handledSummary ?? 'film'}${at} · Smile NOLA`,
+    handledSummary
+      ? `${couple}'s wedding${at}, with ${handledSummary} by Smile NOLA.`
+      : `The wedding film of ${couple}${at}, by Smile NOLA.`,
   )
 }

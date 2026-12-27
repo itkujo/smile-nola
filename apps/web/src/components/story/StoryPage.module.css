@@ -150,6 +150,40 @@ img.backdrop {
   margin: 24px 0 0;
 }
 
+.handled {
+  max-width: 860px;
+  margin: 44px auto 0;
+}
+.handled h3 {
+  color: var(--paper-accent);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.handled ul {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 18px 0;
+  border-block: 1px solid
+    color-mix(in srgb, var(--paper-accent) 40%, transparent);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 32px;
+}
+.handled small {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+.handled a {
+  color: var(--paper-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ============ Stills ============ */
 .grid {
   max-width: 1180px;

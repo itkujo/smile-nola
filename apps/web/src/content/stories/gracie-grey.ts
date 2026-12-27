@@ -3,17 +3,32 @@ import type { Story } from '@/components/story/story'
 const IMAGES = '/images/work/gracie-grey'
 
 export const gracieGrey: Story = {
-  slug: 'gracie-grey-wedding-film',
+  slug: 'gracie-grey-wedding',
   names: ['Gracie', 'Grey'],
-  venue: 'Lod Cook Alumni Center at LSU, Baton Rouge',
+  venue: 'Lod Cook Alumni Center, LSU, Baton Rouge',
   films: [
     { label: 'Trailer', youtubeId: 'QUHZ_OdtD08' },
     { label: 'Highlight film', youtubeId: 'r8sGrFpmn3s' },
   ],
   paragraphs: [
     { toCome: 'who Gracie and Grey are, and what they wanted the day to be' },
-    { toCome: 'the day itself, and the moment everyone remembers' },
+    // Draft, for the owner to edit.
+    'This was a big event for Smile NOLA, and one team covered all of it: the film, the audio during the wedding itself, the uplighting, the photo booth and the LED wall. Radiant Rentals helped us with the uplighting.',
   ],
+  handled: [
+    { what: 'Film' },
+    { what: 'Ceremony audio' },
+    {
+      what: 'Uplighting',
+      helper: {
+        name: 'Radiant Rentals',
+        url: 'https://radiantrentalsnola.com/',
+      },
+    },
+    { what: 'Photo booth' },
+    { what: 'LED wall' },
+  ],
+  handledSummary: 'film, sound, lighting, photo booth and LED wall',
   quote: {
     words: { toCome: 'a sentence or two from Gracie or Grey about the film' },
     from: { toCome: 'who said it' },

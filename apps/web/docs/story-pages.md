@@ -1,7 +1,8 @@
 # Wedding film story pages
 
 A story page is a short page about one wedding film, written for couples, at
-`/work/<couple>-wedding-film`. The first two are Gracie & Grey and Kalli &
+`/work/<couple>-wedding-film`, or `/work/<couple>-wedding` when we did more than
+the film. The first two are Gracie & Grey and Kalli &
 Thibault.
 
 All story pages share one layout. Each wedding has one file with its words,
@@ -75,6 +76,30 @@ in `src/components/story/Ornament.tsx`, with its name in `story.ts`.
 | Pace     | `lively`                                    | `unhurried`                            |
 | Ornament | `bow`, after the ribbon on their invitation | `candles`                              |
 
+## Optional: what we handled
+
+This is content, not a fifth knob. Use it only when Smile NOLA did more than
+the film; leave both parts out otherwise, and nothing shows.
+
+- `handled`: a short list under the words, a few words for each service. If
+  another company helped, add it as `helper` with its name and website, and the
+  page links to it.
+- `handledSummary`: the same services in one phrase, for the browser title and
+  the description search engines show. Start it with "film".
+
+```ts
+handled: [
+  { what: 'Film' },
+  {
+    what: 'Uplighting',
+    helper: { name: 'Company name', url: 'https://example.com/' },
+  },
+],
+handledSummary: 'film and lighting',
+```
+
+List only what we did, without describing it beyond what we know.
+
 ## Filling in the missing words
 
 A part we do not have yet looks like this in the file, and shows as a dashed
@@ -117,7 +142,7 @@ double quotes: `"It's our favorite part."`
    YouTube link after `v=`. Describe each still in its `alt`, for people who
    cannot see it.
 5. **Turn the knobs**, so it does not look like the page before it.
-6. **Copy the route**, `src/routes/_site/work/gracie-grey-wedding-film.tsx`, to
+6. **Copy the route**, `src/routes/_site/work/kalli-thibault-wedding-film.tsx`, to
    a file named after the new `slug`, and change the names in it.
 7. **Add the address** to the list in `src/routes/sitemap[.]xml.ts`, and the
    story to the list in `src/content/stories/stories.test.ts`.

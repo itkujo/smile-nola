@@ -8,7 +8,7 @@ const PAGES = [
   ...COLLECTIONS.map((c) => [`/collections/${c.slug}`, 'monthly', '0.85']),
   ['/portfolio', 'weekly', '0.7'],
   ['/work/lindsey-daniel-wedding-site', 'monthly', '0.6'],
-  ['/work/gracie-grey-wedding-film', 'monthly', '0.6'],
+  ['/work/gracie-grey-wedding', 'monthly', '0.6'],
   ['/work/kalli-thibault-wedding-film', 'monthly', '0.6'],
   ['/about', 'monthly', '0.6'],
   ['/contact', 'monthly', '0.6'],
