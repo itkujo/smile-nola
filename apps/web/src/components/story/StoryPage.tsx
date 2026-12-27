@@ -141,7 +141,7 @@ export function StoryPage({ story }: { story: Story }) {
                     {what}
                     {helper && (
                       <small>
-                        with help from{' '}
+                        in partnership with{' '}
                         <a href={helper.url} target="_blank" rel="noopener">
                           {helper.name}
                         </a>

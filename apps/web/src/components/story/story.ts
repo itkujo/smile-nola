@@ -39,7 +39,7 @@ export interface Film {
 /** One thing Smile NOLA did at the wedding, in a few words. */
 export interface Service {
   what: string
-  /** A company that helped with it. */
+  /** A company we did it with: shows as "in partnership with <name>". */
   helper?: { name: string; url: string }
 }
 
