@@ -5,7 +5,7 @@ const IMAGES = '/images/work/kalli-thibault'
 export const kalliThibault: Story = {
   slug: 'kalli-thibault-wedding-film',
   names: ['Kalli', 'Thibault'],
-  venue: { toCome: 'the venue' },
+  venue: 'The Misi, New Orleans',
   films: [
     { label: 'Teaser', youtubeId: 'z-8B0oFtp0Y' },
     { label: 'Highlight film', youtubeId: 'MYbNF3stOrU' },

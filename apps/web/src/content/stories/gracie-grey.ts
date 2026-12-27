@@ -5,7 +5,7 @@ const IMAGES = '/images/work/gracie-grey'
 export const gracieGrey: Story = {
   slug: 'gracie-grey-wedding-film',
   names: ['Gracie', 'Grey'],
-  venue: { toCome: 'the venue' },
+  venue: 'Lod Cook Alumni Center at LSU, Baton Rouge',
   films: [
     { label: 'Trailer', youtubeId: 'QUHZ_OdtD08' },
     { label: 'Highlight film', youtubeId: 'r8sGrFpmn3s' },
