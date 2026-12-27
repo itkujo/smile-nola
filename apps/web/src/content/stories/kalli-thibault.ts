@@ -12,7 +12,6 @@ export const kalliThibault: Story = {
     { label: 'Highlight film', youtubeId: 'MYbNF3stOrU' },
   ],
   paragraphs: [
-    // Draft, for the owner to edit.
     'We filmed the entire day, and we spent all of it with Kalli. The groomsmen had a camera of their own: we gave them an action camera, and they recorded the fun moments throughout the day. Watch for their footage in the highlight film.',
   ],
   // For now. The owner will replace it with a longer one.

@@ -48,6 +48,8 @@ export interface Story {
   slug: string
   /** The two names, in the order they are shown. */
   names: [string, string]
+  /** The small line above the names. 'a wedding film' when left out. */
+  eyebrow?: string
   /** Goes into the page, its title and its description. */
   venue: Copy
   /** Season and year, for example 'Fall 2026'. */

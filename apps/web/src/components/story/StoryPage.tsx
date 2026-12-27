@@ -101,7 +101,9 @@ export function StoryPage({ story }: { story: Story }) {
             <img className={s.backdrop} src={hero.image} alt="" />
           )}
           <div className={s.heroInner}>
-            <p className={`eyebrow ${s.eyebrow}`}>— a wedding film —</p>
+            <p className={`eyebrow ${s.eyebrow}`}>
+              — {story.eyebrow ?? 'a wedding film'} —
+            </p>
             <h1 id="story-title" className={`${s.title} font-deco`}>
               {names[0].toLowerCase()} <span className={s.amp}>&amp;</span>{' '}
               {names[1].toLowerCase()}

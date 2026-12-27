@@ -5,6 +5,7 @@ const IMAGES = '/images/work/gracie-grey'
 export const gracieGrey: Story = {
   slug: 'gracie-grey-wedding',
   names: ['Gracie', 'Grey'],
+  eyebrow: 'full production',
   venue: 'Lod Cook Alumni Center, LSU, Baton Rouge',
   date: 'Spring 2026',
   films: [
@@ -16,7 +17,6 @@ export const gracieGrey: Story = {
     { label: 'Highlight film', youtubeId: 'r8sGrFpmn3s' },
   ],
   paragraphs: [
-    // Draft, for the owner to edit.
     'This was a big event for Smile NOLA, and one team covered all of it: the film, the audio during the wedding itself, the uplighting, the photo booth and the LED wall. Radiant Rentals helped us with the uplighting.',
   ],
   handled: [

@@ -102,6 +102,16 @@ handledSummary: 'film and lighting',
 
 List only what we did, without describing it beyond what we know.
 
+## Optional: the line above the names
+
+`eyebrow` is the small line above the names. Leave it out, and it says "A
+wedding film". Gracie & Grey's says "Full production", because we did more than
+the film.
+
+```ts
+eyebrow: 'full production',
+```
+
 ## Optional: the date
 
 `date` is the season and year, and shows under the venue. Leave it out, and
