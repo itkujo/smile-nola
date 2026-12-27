@@ -14,7 +14,8 @@ export const kalliThibault: Story = {
     {
       toCome: 'who Kalli and Thibault are, and what they wanted the day to be',
     },
-    { toCome: 'the day itself, and the moment everyone remembers' },
+    // Draft, for the owner to edit.
+    'We filmed the entire day, and we spent all of it with Kalli. The groomsmen had a camera of their own: we gave them an action camera, and they recorded the fun moments throughout the day.',
   ],
   quote: {
     words: {
