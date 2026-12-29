@@ -9,7 +9,7 @@
 # build only emulates the last, small stage.
 # =============================================================================
 
-FROM --platform=$BUILDPLATFORM golang:1.26-alpine AS api-build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS api-build
 WORKDIR /src
 COPY apps/api/go.mod apps/api/go.sum ./
 RUN go mod download
@@ -28,7 +28,7 @@ COPY apps/api/internal/catalog/catalog.json /src/apps/api/internal/catalog/
 RUN VITE_BUILD_TIME="$(date -u +%Y-%m-%dT%H:%M:%SZ)" npm run build
 
 # -----------------------------------------------------------------------------
-FROM alpine:3.23 AS api
+FROM alpine:3.25 AS api
 # sqlite is for backups (see DEPLOY.md). The user's ids are those of the image
 # this one replaced, so it can write to volumes that image made.
 RUN apk add --no-cache ca-certificates tzdata sqlite \
